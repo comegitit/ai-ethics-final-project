@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#92ccff",
+              "surface-container-low": "#f3f3f3",
+              "surface-container-highest": "#e2e2e2",
+              "outline": "#926e6b",
+              "on-error-container": "#93000a",
+              "surface-tint": "#c0001a",
+              "error-container": "#ffdad6",
+              "surface-dim": "#dadada",
+              "secondary": "#5f5e5e",
+              "on-tertiary-fixed-variant": "#004b73",
+              "secondary-fixed-dim": "#c8c6c6",
+              "primary-fixed": "#ffdad6",
+              "secondary-fixed": "#e4e2e1",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-container": "#eeeeee",
+              "surface-bright": "#f9f9f9",
+              "on-secondary-container": "#656464",
+              "tertiary-fixed": "#cce5ff",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f1f1f1",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e8e8e8",
+              "on-surface-variant": "#5d3f3c",
+              "on-primary-container": "#ffecea",
+              "tertiary": "#005a89",
+              "on-tertiary-container": "#e7f2ff",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-container": "#0073ae",
+              "surface": "#f9f9f9",
+              "secondary-container": "#e4e2e1",
+              "background": "#f9f9f9",
+              "outline-variant": "#e7bdb9",
+              "on-primary": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "on-error": "#ffffff",
+              "surface-variant": "#e2e2e2",
+              "inverse-primary": "#ffb3ad",
+              "on-tertiary-fixed": "#001d31",
+              "on-primary-fixed-variant": "#930011",
+              "primary-container": "#d91023",
+              "on-background": "#1a1c1c",
+              "primary-fixed-dim": "#ffb3ad",
+              "primary": "#ad0017",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .voter-seal-gradient {
+            background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+        }
+        .glass-header {
+            background-color: rgba(249, 249, 249, 0.8);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/20 shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="text-xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">National Registry</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-['Public_Sans'] font-medium text-sm tracking-tight">
+<a class="text-red-700 dark:text-red-500 font-semibold border-b-2 border-red-700 pb-1" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Verify</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Help</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-600 hover:opacity-80 transition-opacity" data-icon="account_circle">account_circle</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 min-h-screen">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 pt-16 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified_user">verified_user</span>
+<span class="font-label text-xs uppercase tracking-widest text-secondary font-bold">Official Verification Portal</span>
+</div>
+<h1 class="font-headline text-5xl lg:text-7xl font-bold tracking-tight text-on-surface leading-[1.1]">
+                    Voter Identity <br/>
+<span class="text-primary">Verification System</span>
+</h1>
+<p class="font-body text-lg text-secondary max-w-xl leading-relaxed">
+                    A secure, two-step authentication process designed to ensure the integrity of your democratic participation. Authenticate using your biometric data and national ID through our encrypted protocol.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="voter-seal-gradient px-8 py-4 rounded-lg text-on-primary font-semibold flex items-center gap-2 shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">
+<span>Start Verification</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-container-high px-8 py-4 rounded-lg text-primary font-semibold hover:bg-surface-container-highest transition-colors">
+                        Instructions
+                    </button>
+</div>
+<!-- Trust Indicators -->
+<div class="flex flex-wrap gap-8 pt-8 border-t border-outline-variant/20">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="security">security</span>
+</div>
+<div>
+<p class="font-label text-[10px] uppercase font-bold text-secondary">Security</p>
+<p class="font-body text-sm font-semibold">Secure Protocol</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="lock">lock</span>
+</div>
+<div>
+<p class="font-label text-[10px] uppercase font-bold text-secondary">Privacy</p>
+<p class="font-body text-sm font-semibold">256-Bit Encryption</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square bg-surface-container-low rounded-xl overflow-hidden shadow-2xl relative z-10">
+<img alt="Identity Verification" class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="Modern high-tech workspace with subtle Peruvian patterns, glowing digital interface showing secure identity verification graphs in red and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY1tqKjNs8GfAVI_CKdMJM-ShES-vfPF-AINbSZBH7IwFGCmn9QGEA74IIRW1u1xHG6qCApXwgkoXUWdnwtYFJUZ19XbUmhk9BlpeU2X-cg45VUnspPzM688Dxa5bF0qyycW75y29oVSzuv3o1dVxRM8dU77l5xQOxV8Gf7Djs7Yt2MzRvETC2usQrvakYTTswB0k22P3775S-cWsHtIB3A4XUrBuh8nkGra2dqjDVVB8aPJyIzIPacRg-N-Dr009Zpdp2mP0uoCqv"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+</div>
+<!-- Asymmetric background element -->
+<div class="absolute -top-6 -right-6 w-full h-full bg-surface-container border border-outline-variant/10 rounded-xl -z-0"></div>
+</div>
+</section>
+<!-- Process Bento Grid -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16">
+<h2 class="font-headline text-3xl font-semibold mb-4">Secure Verification Steps</h2>
+<p class="text-secondary max-w-lg">Our system utilizes layered security to verify your identity without compromising your personal data privacy.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between min-h-[300px] hover:shadow-xl transition-shadow">
+<div>
+<div class="text-primary font-headline text-4xl font-bold mb-6">01</div>
+<h3 class="font-headline text-xl font-bold mb-3">ID Document Scan</h3>
+<p class="text-secondary font-body text-sm leading-relaxed">Capture a high-resolution image of your National Identity Document. Our AI validates its authenticity instantly.</p>
+</div>
+<div class="mt-8 flex justify-end">
+<span class="material-symbols-outlined text-surface-container-highest text-5xl" data-icon="badge">badge</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between min-h-[300px] hover:shadow-xl transition-shadow">
+<div>
+<div class="text-primary font-headline text-4xl font-bold mb-6">02</div>
+<h3 class="font-headline text-xl font-bold mb-3">Biometric Match</h3>
+<p class="text-secondary font-body text-sm leading-relaxed">Perform a quick facial scan. We match your liveness features against the official registry for total certainty.</p>
+</div>
+<div class="mt-8 flex justify-end">
+<span class="material-symbols-outlined text-surface-container-highest text-5xl" data-icon="face">face</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="bg-primary-container p-8 rounded-xl flex flex-col justify-between min-h-[300px] text-on-primary-container">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6" data-icon="task_alt">task_alt</span>
+<h3 class="font-headline text-xl font-bold mb-3">Final Validation</h3>
+<p class="font-body text-sm leading-relaxed opacity-90">Upon successful matching, your session is cryptographically signed and your voter status is confirmed for the portal.</p>
+</div>
+<div class="mt-8">
+<button class="w-full bg-white text-primary py-3 rounded-lg font-bold text-sm uppercase tracking-wider">Learn More</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Informational Section -->
+<section class="max-w-7xl mx-auto px-8 py-24 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<div class="aspect-video bg-surface-container rounded-xl overflow-hidden relative group">
+<img alt="Document processing" class="w-full h-full object-cover" data-alt="Close up of high quality official documents with security watermarks and holographic seals reflecting clean bright light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdQGR-dnz1J13MHzTkxzEhe3mcdPqwfJvaUpMVXDq6liGPu0dpynZfVcUr_vPKMGUR3TmCrfhhtspAFFRbDC4VUfh2AjuntUBQgJzZRuZy-e5JxuKmRpH3FXoFrzFBNUYhfZZqfsGUeYrOrP_iM6_38eWYRcxoABYZwfW774ySpHmPORS4-Fm7UIZubulM266tCetVSS2WttiK7xbSejkozsShooyl_X323B5Pu4VRI0JzOu9yP6RGHcP6ADLYyLZdcOofzur-VFa-"/>
+<div class="absolute inset-0 flex items-center justify-center bg-on-surface/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg cursor-pointer">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="play_arrow">play_arrow</span>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-6">
+<h2 class="font-headline text-3xl font-bold">Data Privacy is Our <br/>Foundation</h2>
+<p class="font-body text-secondary leading-relaxed">
+                    The National Registry adheres to the strictest international standards for data protection. Your biometric data is encrypted locally and is never stored on our central servers in a readable format.
+                </p>
+<ul class="space-y-4 pt-4">
+<li class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-tertiary mt-0.5" data-icon="check_circle">check_circle</span>
+<div>
+<p class="font-bold text-sm">GDPR &amp; LGPD Compliant</p>
+<p class="text-xs text-secondary">Meeting global standards for personal data sovereignty.</p>
+</div>
+</li>
+<li class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-tertiary mt-0.5" data-icon="check_circle">check_circle</span>
+<div>
+<p class="font-bold text-sm">End-to-End Encryption</p>
+<p class="text-xs text-secondary">Your data is ciphered from your device to the validation core.</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<div class="font-bold text-slate-900 dark:text-white font-headline">National Registry</div>
+<div class="flex gap-8 font-['Inter'] text-xs text-slate-500 dark:text-slate-400">
+<a class="text-slate-500 hover:text-red-600 transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-red-600 transition-colors" href="#">Transparency</a>
+<a class="text-slate-500 hover:text-red-600 transition-colors" href="#">Contact</a>
+</div>
+<p class="font-['Inter'] text-xs text-slate-500 dark:text-slate-400">
+                © 2024 National Registry of Peru. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>

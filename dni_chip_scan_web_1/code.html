@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#92ccff",
+              "surface-container-low": "#f3f3f3",
+              "surface-container-highest": "#e2e2e2",
+              "outline": "#926e6b",
+              "on-error-container": "#93000a",
+              "surface-tint": "#c0001a",
+              "error-container": "#ffdad6",
+              "surface-dim": "#dadada",
+              "secondary": "#5f5e5e",
+              "on-tertiary-fixed-variant": "#004b73",
+              "secondary-fixed-dim": "#c8c6c6",
+              "primary-fixed": "#ffdad6",
+              "secondary-fixed": "#e4e2e1",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-container": "#eeeeee",
+              "surface-bright": "#f9f9f9",
+              "on-secondary-container": "#656464",
+              "tertiary-fixed": "#cce5ff",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f1f1f1",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e8e8e8",
+              "on-surface-variant": "#5d3f3c",
+              "on-primary-container": "#ffecea",
+              "tertiary": "#005a89",
+              "on-tertiary-container": "#e7f2ff",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-container": "#0073ae",
+              "surface": "#f9f9f9",
+              "secondary-container": "#e4e2e1",
+              "background": "#f9f9f9",
+              "outline-variant": "#e7bdb9",
+              "on-primary": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "on-error": "#ffffff",
+              "surface-variant": "#e2e2e2",
+              "inverse-primary": "#ffb3ad",
+              "on-tertiary-fixed": "#001d31",
+              "on-primary-fixed-variant": "#930011",
+              "primary-container": "#d91023",
+              "on-background": "#1a1c1c",
+              "primary-fixed-dim": "#ffb3ad",
+              "primary": "#ad0017",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .voters-seal-gradient {
+        background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+      }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">National Registry</div>
+<div class="hidden md:flex items-center gap-8 font-['Public_Sans'] font-medium text-sm tracking-tight">
+<a class="text-red-700 dark:text-red-500 font-semibold border-b-2 border-red-700 pb-1" href="#">Verify</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Help</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity p-2 rounded-full">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-12 min-h-[calc(100vh-80px)]">
+<div class="max-w-4xl mx-auto px-6">
+<!-- Step Indicator -->
+<div class="mb-12">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label text-xs font-bold uppercase tracking-widest text-primary">Identity Verification</span>
+<span class="font-label text-xs font-bold text-secondary">Step 1 of 2</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-1/2 rounded-full"></div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<!-- Instruction Side -->
+<div class="md:col-span-5 space-y-8">
+<header>
+<h1 class="font-headline text-4xl font-bold tracking-tight text-on-surface mb-4 leading-tight">
+                            Scan your <br/><span class="text-primary">Electronic DNI</span>
+</h1>
+<p class="text-body-md text-secondary leading-relaxed">
+                            Position your Electronic DNI card near your device's NFC reader or use your camera to scan the secure encrypted chip.
+                        </p>
+</header>
+<div class="p-6 bg-surface-container-lowest rounded-xl border-l-4 border-primary shadow-sm">
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary" data-icon="nfc">nfc</span>
+<div>
+<h3 class="font-bold text-sm mb-1">NFC Detection Active</h3>
+<p class="text-xs text-secondary">Ensure your device is unlocked and the card is flush against the back surface.</p>
+</div>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="text-xs font-bold font-label uppercase text-primary animate-pulse">Searching for DNI...</span>
+<span class="text-xs font-medium text-secondary">45% Complete</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full voters-seal-gradient w-[45%] transition-all duration-1000"></div>
+</div>
+</div>
+</div>
+<!-- Visual Side -->
+<div class="md:col-span-7">
+<div class="relative group">
+<!-- Abstract "Digital Ledger" backdrop -->
+<div class="absolute -inset-4 bg-surface-container-low rounded-3xl -z-10 transform rotate-1 transition-transform group-hover:rotate-0"></div>
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm aspect-[4/3] flex items-center justify-center relative">
+<!-- High Quality Image Placeholder -->
+<img alt="DNI Chip Scan Illustration" class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="Close-up of a high-tech electronic identity card with a gold chip being scanned by a modern smartphone held by a hand in professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqEYjCpI9VEMYSdmzbnqcslyIYse9qwRnjzGCCX5v_A9s3YpiDF1xsrq9v6oZQowU_sd5wDCUVXtEYdCOFwd5GX7zsYLK_517vMuXGO1Lx98_CAdd55vQc9ycgoYPo_9y9iuECW_kiXSOua2-xQPjCczh4b-tJzwEKDa7_P7x2--wTVoGPCtLq8a97B-Xgsj82KBgEL60OnLFYU570oKaJ-noTyA-w04x4ZWTbtrt0NbYhQ4ajgOgyljDyaqd9K8O-jUt1qDaG0VJi"/>
+<!-- Scanner Overlay Effect -->
+<div class="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-primary/5 pointer-events-none"></div>
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-primary/30 shadow-[0_0_15px_rgba(173,0,23,0.5)] animate-bounce"></div>
+<!-- Floating Icon -->
+<div class="absolute bottom-6 right-6 bg-white p-4 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="contactless">contactless</span>
+</div>
+</div>
+<!-- Secondary Action -->
+<div class="mt-8 flex flex-col sm:flex-row gap-4">
+<button class="flex-1 voters-seal-gradient text-on-primary font-bold py-4 px-6 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-95 shadow-lg">
+<span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span>
+                                Use Camera Instead
+                            </button>
+<button class="flex-1 bg-surface-container-high text-on-surface font-bold py-4 px-6 rounded-lg flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-all">
+                                Cancel
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<div class="font-bold text-slate-900 dark:text-white">National Registry of Peru</div>
+<div class="flex gap-6 font-['Inter'] text-xs text-slate-500 dark:text-slate-400">
+<a class="text-slate-500 hover:text-red-600 transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-red-600 transition-colors" href="#">Transparency</a>
+<a class="text-slate-500 hover:text-red-600 transition-colors" href="#">Contact</a>
+</div>
+<div class="font-['Inter'] text-xs text-slate-500 dark:text-slate-400">
+                © 2024 National Registry of Peru. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

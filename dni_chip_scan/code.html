@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#001d44",
+              "primary-container": "#00326b",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#cfe6f2",
+              "surface-dim": "#c7dde9",
+              "background": "#f3faff",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#005312",
+              "on-secondary-container": "#4e6874",
+              "on-background": "#071e27",
+              "on-surface": "#071e27",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#002204",
+              "secondary-container": "#cbe7f5",
+              "surface-variant": "#cfe6f2",
+              "surface-container-high": "#d5ecf8",
+              "surface-container": "#dbf1fe",
+              "on-tertiary-container": "#5ead5c",
+              "inverse-primary": "#abc7ff",
+              "outline": "#737780",
+              "inverse-on-surface": "#dff4ff",
+              "outline-variant": "#c3c6d1",
+              "secondary-fixed-dim": "#afcbd8",
+              "tertiary": "#002504",
+              "primary-fixed": "#d7e2ff",
+              "surface-tint": "#255dad",
+              "on-primary-container": "#6b9bef",
+              "surface-bright": "#f3faff",
+              "primary-fixed-dim": "#abc7ff",
+              "tertiary-container": "#003d0b",
+              "secondary-fixed": "#cbe7f5",
+              "tertiary-fixed-dim": "#88d982",
+              "secondary": "#48626e",
+              "surface-container-low": "#e6f6ff",
+              "tertiary-fixed": "#a3f69c",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#00458f",
+              "on-surface-variant": "#43474f",
+              "on-error": "#ffffff",
+              "on-secondary-fixed": "#021f29",
+              "surface": "#f3faff",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#304a55",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#001b3f",
+              "inverse-surface": "#1e333c"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Public Sans"],
+              "label": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<nav class="flex justify-between items-center px-6 h-16 w-full sticky top-0 z-50 bg-[#f3faff] dark:bg-slate-950">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-[#dbf1fe]/50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<span class="text-lg font-black tracking-tight text-[#071e27] dark:text-slate-100">Peru National Election Portal</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-[#dbf1fe]/50 transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance">account_balance</span>
+</button>
+<button class="p-2 rounded-full hover:bg-[#dbf1fe]/50 transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="help_outline">help_outline</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Area: DNI Chip Scanning -->
+<main class="flex-grow flex items-center justify-center px-4 py-12">
+<div class="max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Asymmetric Left Content: Instructions -->
+<div class="lg:col-span-5 space-y-8">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium tracking-wide">
+                    Step 2 of 4: Security Verification
+                </div>
+<h1 class="text-5xl font-extrabold text-primary leading-tight tracking-tighter font-headline">
+                    Electronic DNI Chip Scan
+                </h1>
+<p class="text-xl text-on-surface-variant leading-relaxed">
+                    Please place your Electronic DNI on the reader to scan the chip. This ensures the highest level of cryptographic security for your vote.
+                </p>
+<!-- Status List -->
+<div class="space-y-4 pt-4">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Device Connected</p>
+<p class="text-sm text-on-surface-variant">Contactless reader ready</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-highest border-2 border-primary-fixed">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">nfc</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Waiting for DNI</p>
+<p class="text-sm text-on-surface-variant">Place card near the icon</p>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<button class="px-8 py-4 rounded-xl bg-surface-container-highest text-on-secondary-container font-bold hover:brightness-105 transition-all flex items-center gap-2 active:scale-95">
+<span class="material-symbols-outlined">cancel</span>
+                        Cancel Process
+                    </button>
+</div>
+</div>
+<!-- Asymmetric Right Content: Biometric/Hardware Interface -->
+<div class="lg:col-span-7 relative">
+<div class="aspect-square w-full max-w-lg mx-auto bg-surface-container-lowest rounded-[2rem] shadow-[0_10px_40px_rgba(7,30,39,0.06)] p-8 flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Decorative Background Texture -->
+<div class="absolute inset-0 opacity-5 pointer-events-none">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full filter blur-[80px] -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-primary-container rounded-full filter blur-[80px] translate-y-1/2 -translate-x-1/2"></div>
+</div>
+<!-- Scanning Visualization Container -->
+<div class="relative w-full max-w-sm aspect-[3/2] rounded-2xl bg-surface-container overflow-hidden group">
+<!-- Simulated Card and Reader Image -->
+<div class="absolute inset-0 flex items-center justify-center p-6">
+<img alt="Contactless smart card reader with an ID card being placed on it" class="w-full h-full object-cover rounded-xl opacity-90" data-alt="Modern sleek white electronic ID card being held above a minimalist circular contactless chip reader on a clean office desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH-YknrWolgGSwDhxo0Eh4-h115q5ZJQQBBnRokvMVnWu5yslqyUln44J0VcIsT1HVT4i4c5SuRX2m5ZlUa758aEopkNHHvsX7C1ZqEWrB_ErGXRQAaan_iIRkP8ud8Pb6AyU7JmfT2DwV9Eu6eZVQIATk2pFP1OPLRtQo2sjosC-6tRDZZ5_eeIMZN9a3DcZPRsVf8EL_1TVGKO48YVU_zB-a8O00WbB0NNRvKe9ogfASZ7OWwt2X2Q_DJ5B4-SkUcGXVBXfqpSBM"/>
+</div>
+<!-- Scanning Animation Overlay -->
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="w-24 h-24 rounded-full border-4 border-primary/20 flex items-center justify-center">
+<div class="w-16 h-16 rounded-full border-4 border-primary animate-pulse flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">sensors</span>
+</div>
+</div>
+</div>
+<!-- Progress Bar Overlay -->
+<div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-primary/40 to-transparent">
+<div class="flex justify-between items-end mb-2">
+<span class="text-white text-sm font-bold tracking-widest uppercase">Initializing Scan</span>
+<span class="text-white text-xs font-medium">35%</span>
+</div>
+<div class="h-2 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed w-[35%] rounded-full shadow-[0_0_10px_#a3f69c]"></div>
+</div>
+</div>
+</div>
+<!-- Instruction Note -->
+<div class="mt-10 text-center space-y-2">
+<p class="font-bold text-primary flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">info</span>
+                            Keep card steady for 3 seconds
+                        </p>
+<p class="text-sm text-on-surface-variant max-w-xs mx-auto">
+                            Ensure the card is parallel to the reader surface for optimal signal strength.
+                        </p>
+</div>
+</div>
+<!-- Floating Badge -->
+<div class="absolute -top-6 -right-6 glass-panel p-6 rounded-2xl shadow-xl border border-outline-variant/20 hidden md:block">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Security Level</p>
+<p class="text-lg font-black text-primary">AES-256 Encrypted</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-t border-[#c3c6d1]/20 shadow-[0_-10px_40px_rgba(7,30,39,0.06)] rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-[#071e27]/60 dark:text-slate-500 px-5 py-1.5 hover:opacity-80 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#071e27]/60 dark:text-slate-500 px-5 py-1.5 hover:opacity-80 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">ID Scan</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#d7e2ff] dark:bg-blue-900/40 text-[#001d44] dark:text-blue-100 rounded-xl px-5 py-1.5 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">Biometrics</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#071e27]/60 dark:text-slate-500 px-5 py-1.5 hover:opacity-80 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">Status</span>
+</a>
+</nav>
+</body></html>

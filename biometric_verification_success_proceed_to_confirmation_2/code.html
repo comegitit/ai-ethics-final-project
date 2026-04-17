@@ -1,0 +1,243 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Biometric Verification Successful | National Registry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed-dim": "#92ccff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container-highest": "#e2e2e2",
+                        "outline": "#926e6b",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#c0001a",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dadada",
+                        "secondary": "#5f5e5e",
+                        "on-tertiary-fixed-variant": "#004b73",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "primary-fixed": "#ffdad6",
+                        "secondary-fixed": "#e4e2e1",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container": "#eeeeee",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-container": "#656464",
+                        "tertiary-fixed": "#cce5ff",
+                        "on-primary-fixed": "#410003",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface-variant": "#5d3f3c",
+                        "on-primary-container": "#ffecea",
+                        "tertiary": "#005a89",
+                        "on-tertiary-container": "#e7f2ff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#474747",
+                        "tertiary-container": "#0073ae",
+                        "surface": "#f9f9f9",
+                        "secondary-container": "#e4e2e1",
+                        "background": "#f9f9f9",
+                        "outline-variant": "#e7bdb9",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "inverse-primary": "#ffb3ad",
+                        "on-tertiary-fixed": "#001d31",
+                        "on-primary-fixed-variant": "#930011",
+                        "primary-container": "#d91023",
+                        "on-background": "#1a1c1c",
+                        "primary-fixed-dim": "#ffb3ad",
+                        "primary": "#ad0017",
+                        "on-secondary": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .biometric-guide {
+            border: 2px dashed rgba(255, 255, 255, 0.4);
+            border-radius: 50%;
+        }
+        .voter-seal-gradient {
+            background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+        }
+        /* Scanning line on success state */
+        .scanning-line-success {
+            height: 2px;
+            background: #22c55e;
+            box-shadow: 0 0 15px #dcfce7;
+            position: absolute;
+            width: 100%;
+            top: 50%;
+            z-index: 20;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">National Registry</div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-medium text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Home</a>
+<a class="text-red-700 dark:text-red-500 font-semibold border-b-2 border-red-700 pb-1" href="#">Verify</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Help</a>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300 cursor-pointer hover:opacity-80 transition-opacity" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="flex-grow pt-32 pb-20 px-6 max-w-6xl mx-auto w-full">
+<!-- Stepper Component -->
+<div class="mb-12 flex items-center justify-start gap-4">
+<!-- Step 1: Completed -->
+<div class="flex items-center gap-2">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-tertiary text-white text-xs font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-label font-bold text-secondary uppercase tracking-widest">Step 1: Identity</span>
+</div>
+<!-- Separator -->
+<div class="h-[2px] w-12 bg-surface-container-highest"></div>
+<!-- Step 2: Completed -->
+<div class="flex items-center gap-2">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-tertiary text-white text-xs font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-label font-bold text-on-surface uppercase tracking-widest">Step 2: Biometrics</span>
+</div>
+<!-- Separator -->
+<div class="h-[2px] w-12 bg-surface-container-highest"></div>
+<!-- Step 3: Upcoming -->
+<div class="flex items-center gap-2">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-surface-container-highest text-secondary text-xs font-bold">3</span>
+<span class="text-sm font-label font-bold text-secondary uppercase tracking-widest">Step 3: Confirmation</span>
+</div>
+</div>
+<!-- Main Content Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Instructions & Status -->
+<div class="lg:col-span-4 space-y-8">
+<div class="space-y-4">
+<h1 class="text-4xl md:text-5xl font-headline font-bold text-on-surface leading-tight tracking-tight">
+                    Facial<br/><span class="text-primary">Verification</span></h1>
+<p class="text-secondary body-md max-w-sm leading-relaxed">
+                    To ensure the security of your vote and maintain institutional transparency, we require a live biometric match against the data stored in your DNI chip.
+                </p>
+</div>
+<div class="bg-green-50 p-6 rounded-xl space-y-4 border-l-4 border-green-500">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-green-600" data-icon="verified">verified</span>
+<div class="space-y-2">
+<p class="font-bold text-sm font-headline text-green-800">Instructions</p>
+<p class="text-sm text-green-800 leading-relaxed">
+                            Your identity has been successfully verified against the DNI chip. You may now proceed to the voting booth.
+                        </p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 rounded-lg font-semibold tracking-wide flex items-center justify-center gap-2 transition-transform bg-white border-2 border-slate-200 text-secondary opacity-50 cursor-not-allowed text-primary border-primary hover:bg-red-50">
+                    Proceed to Confirmation
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<button class="text-secondary font-medium hover:text-primary transition-colors flex items-center justify-center gap-2 px-6 py-3 hover:bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-lg">cancel</span>
+                    Cancel Process
+                </button>
+</div>
+<div class="space-y-3 pt-4">
+<div class="flex items-center gap-3 text-sm text-secondary">
+<span class="material-symbols-outlined text-tertiary" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span>Encrypted end-to-end processing</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-secondary">
+<span class="material-symbols-outlined text-tertiary" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span>Official National Registry Protocol</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Camera Canvas (Success State) -->
+<div class="lg:col-span-8">
+<div class="relative bg-surface-container-low rounded-xl overflow-hidden shadow-xl border border-green-500/20 aspect-video">
+<!-- HUD Overlay -->
+<div class="absolute inset-0 z-10 flex items-center justify-center">
+<!-- Camera Frame Corners -->
+<div class="absolute top-12 left-12 w-16 h-16 border-t-4 border-l-4 border-green-500 rounded-tl-lg"></div>
+<div class="absolute top-12 right-12 w-16 h-16 border-t-4 border-r-4 border-green-500 rounded-tr-lg"></div>
+<div class="absolute bottom-12 left-12 w-16 h-16 border-b-4 border-l-4 border-green-500 rounded-bl-lg"></div>
+<div class="absolute bottom-12 right-12 w-16 h-16 border-b-4 border-r-4 border-green-500 rounded-br-lg"></div>
+<!-- Face Target -->
+<div class="w-72 h-72 border-2 border-dashed border-green-500/40 rounded-full flex items-center justify-center relative">
+<!-- Success scan line -->
+<div class="scanning-line-success"></div>
+</div>
+</div><div class="absolute inset-0 z-30 flex items-center justify-center pointer-events-none">
+<h2 class="text-white text-4xl md:text-5xl font-black tracking-tighter uppercase drop-shadow-[0_0_15px_rgba(34,197,94,1)] text-center">
+    Verification Successful
+  </h2>
+</div>
+<!-- Image Content (Cartoon Style as required) -->
+<div class="absolute inset-0 bg-green-500/20 z-[5] pointer-events-none"></div><img alt="Camera feed" class="w-full h-full object-cover opacity-90" data-alt="Professional cartoon-style illustration of a person's face for biometric scanning, high quality, clean lines, minimalist style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf7AfSV-6SiFrGq6YxAoDWEnpiH-52GLUr2llZpX5Equ_uC5E-sb2xhdj1yZrNb7zqvk_w4c-g7GLsEZzDkGuc8hSsM_eGei2gwV7DLBFzwgR9KAupwYS1OqsRiHAun4hWCwyZ502LWQgfSTddRYXw93vLy3ZT9whfc_i91z1nfTKwaiObSQGK1cnJ3mncZX7JOPoFAnPlas0RH5cJ8LA6i54i3RTsLrcrB281YktefPBvz7fpXNQNe_NDOHbZ14H55KuTi33xIgg4"/>
+<!-- Progress Bar Overlay (Success State) -->
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/70 to-transparent z-20">
+<div class="flex justify-between items-end mb-2 justify-end">
+<span class="text-white font-headline font-black text-sm">100%</span>
+</div>
+<div class="h-2 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-green-500 w-full shadow-[0_0_10px_#22c55e]"></div>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="p-8 flex flex-col md:flex-row items-center justify-between gap-6 bg-white border border-t-0 border-outline-variant/20 rounded-b-xl">
+<div class="flex items-center gap-4">
+<div class="p-3 rounded-lg bg-green-50">
+<span class="material-symbols-outlined text-green-600" data-icon="videocam">videocam</span>
+</div>
+<div>
+<p class="text-xs font-label font-bold text-secondary uppercase">System Device</p>
+<p class="text-sm font-semibold">FaceTime HD Camera (Built-in)</p>
+</div>
+</div>
+</div>
+<!-- Footnote -->
+<p class="mt-6 text-center text-xs text-secondary italic">
+                By clicking "Proceed to Vote," you acknowledge the completion of the biometric verification process. Data is not stored after session completion.
+            </p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<div class="font-bold text-slate-900 dark:text-white">National Registry</div>
+<div class="font-['Inter'] text-xs text-slate-500 dark:text-slate-400">© 2024 National Registry of Peru. All rights reserved.</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-red-600 font-['Inter'] text-xs transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-red-600 font-['Inter'] text-xs transition-colors" href="#">Transparency</a>
+<a class="text-slate-500 hover:text-red-600 font-['Inter'] text-xs transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

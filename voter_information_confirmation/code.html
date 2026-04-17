@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#930011",
+              "on-secondary-container": "#656464",
+              "surface-variant": "#e2e2e2",
+              "surface": "#f9f9f9",
+              "primary-container": "#d91023",
+              "inverse-on-surface": "#f1f1f1",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e2e2e2",
+              "tertiary-container": "#0073ae",
+              "secondary": "#5f5e5e",
+              "on-secondary-fixed-variant": "#474747",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-container-low": "#f3f3f3",
+              "surface-bright": "#f9f9f9",
+              "error": "#ba1a1a",
+              "surface-container": "#eeeeee",
+              "primary": "#ad0017",
+              "on-tertiary-container": "#e7f2ff",
+              "primary-fixed": "#ffdad6",
+              "on-tertiary-fixed": "#001d31",
+              "on-primary-fixed": "#410003",
+              "secondary-fixed": "#e4e2e1",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#92ccff",
+              "on-surface-variant": "#5d3f3c",
+              "secondary-container": "#e4e2e1",
+              "on-surface": "#1a1c1c",
+              "secondary-fixed-dim": "#c8c6c6",
+              "outline": "#926e6b",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#ffb3ad",
+              "on-tertiary-fixed-variant": "#004b73",
+              "surface-container-lowest": "#ffffff",
+              "surface-tint": "#c0001a",
+              "on-background": "#1a1c1c",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#cce5ff",
+              "surface-container-high": "#e8e8e8",
+              "error-container": "#ffdad6",
+              "surface-dim": "#dadada",
+              "on-primary-container": "#ffecea",
+              "on-error": "#ffffff",
+              "background": "#f9f9f9",
+              "tertiary": "#005a89",
+              "outline-variant": "#e7bdb9",
+              "primary-fixed-dim": "#ffb3ad",
+              "inverse-surface": "#2f3131"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .voters-seal-gradient {
+            background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+        }
+        .ghost-border {
+            border: 1px solid rgba(231, 189, 185, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-[#f9f9f9] dark:bg-slate-950 font-['Public_Sans'] antialiased border-b-0 sticky top-0 z-50">
+<div class="flex justify-between items-center px-8 h-16 w-full max-auto">
+<div class="text-xl font-bold tracking-tight text-[#D91023] dark:text-[#ffdad6]">
+                National Registry
+            </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#ad0017] transition-colors duration-200" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#ad0017] transition-colors duration-200" href="#">Procedures</a>
+<a class="text-[#D91023] font-semibold border-b-2 border-[#D91023] pb-1" href="#">Verification</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#ad0017] transition-colors duration-200" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-secondary font-medium px-4 py-2 hover:bg-[#eeeeee] rounded-lg transition-colors">Login</button>
+<button class="bg-[#ad0017] text-white px-5 py-2 rounded-lg font-semibold hover:opacity-90 transition-all active:scale-[0.98]">Register</button>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-6 py-12 md:py-20">
+<!-- Institutional Progress Stepper -->
+<div class="mb-16">
+<div class="flex items-center justify-between relative">
+<!-- Progress Line -->
+<div class="absolute top-5 left-0 w-full h-0.5 bg-surface-container-highest -z-10"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="text-[0.75rem] font-bold uppercase tracking-wider text-tertiary">1. IDENTITY</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="text-[0.75rem] font-bold uppercase tracking-wider text-tertiary">2. BIOMETRICS</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white ring-4 ring-primary-fixed">
+<span class="font-bold">3</span>
+</div>
+<span class="text-[0.75rem] font-bold uppercase tracking-wider text-primary">3. CONFIRMATION</span>
+</div>
+</div>
+</div>
+<!-- Main Title -->
+<div class="mb-12">
+<h1 class="font-headline text-[2.5rem] md:text-display-lg font-bold text-on-surface leading-tight">
+                Voter Information <br/><span class="text-primary">Confirmation</span>
+</h1>
+</div>
+<!-- Success Message -->
+<div class="mb-10 p-6 bg-tertiary-container/10 border-l-4 border-tertiary rounded-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary mt-1">verified_user</span>
+<p class="text-on-surface font-medium leading-relaxed">
+                Identity verification process complete. Your credentials have been matched successfully against the data in your DNI chip.
+            </p>
+</div>
+<!-- Voter Details Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16">
+<!-- Voter Card (Asymmetric Layout) -->
+<div class="md:col-span-5 flex flex-col items-center justify-center p-8 bg-surface-container-lowest rounded-xl shadow-[0_40px_40px_-15px_rgba(0,0,0,0.04)] ghost-border">
+<div class="w-48 h-64 rounded-lg overflow-hidden bg-surface-container mb-6 relative group">
+<img class="w-full h-full object-cover grayscale opacity-90 group-hover:grayscale-0 transition-all duration-500" data-alt="Institutional cartoon style portrait of a professional male citizen for an identification document, clean lines, minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWsqO_B7I-9vr5sBu3hz02s01yCHe0prwPnDPnwBm4Yynn0iOp1CsajF2V3g7pIG4rt4wDHqim9uWPrAgDM5-8JfUJRV_3Vm3u1FHSJflOcp3jm0M9UVny1OF8LghQK4ItTnh8786Ilf8BFQ0Zj36Kl4h6LPZAgqyWrewt6fm0UpWfjTRwTpRdGl3J6NrPf6bLe-iiPyjRgji7a-iHWa3VvEQiQEioYfRebN8eApzsqZzonMpUFil1SLyIrwG1OBtH7U2ZDhvi1Y4m"/>
+<div class="absolute inset-0 border-4 border-white/50 pointer-events-none"></div>
+</div>
+<div class="text-center">
+<span class="text-[0.65rem] font-bold uppercase tracking-widest text-secondary mb-1 block">Official Portrait</span>
+<div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+</div>
+<!-- Data Fields -->
+<div class="md:col-span-7 flex flex-col justify-center space-y-8 pl-0 md:pl-8">
+<div class="grid grid-cols-1 gap-8">
+<div>
+<label class="text-[0.75rem] font-bold uppercase tracking-widest text-secondary mb-2 block">Full Name</label>
+<p class="font-headline text-xl font-semibold text-on-surface tracking-tight">JUAN PABLO PEREZ GARCIA</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="text-[0.75rem] font-bold uppercase tracking-widest text-secondary mb-2 block">DNI Number</label>
+<p class="font-headline text-xl font-semibold text-on-surface">45889021</p>
+</div>
+<div>
+<label class="text-[0.75rem] font-bold uppercase tracking-widest text-secondary mb-2 block">Birth Date</label>
+<p class="font-headline text-xl font-semibold text-on-surface">14 MAY 1988</p>
+</div>
+</div>
+<div>
+<label class="text-[0.75rem] font-bold uppercase tracking-widest text-secondary mb-2 block">Address</label>
+<p class="text-body-md text-secondary leading-relaxed">Calle Los Olivos 452, Urb. San Antonio, <br/>Lima, Perú</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Section -->
+<div class="flex flex-col items-center gap-6">
+<button class="voters-seal-gradient w-full max-w-md py-4 rounded-xl text-on-primary font-bold tracking-wide shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span>PROCEED TO VOTING BOOTH</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<a class="text-secondary hover:text-primary font-medium text-sm transition-colors border-b border-transparent hover:border-primary pb-0.5" href="#">
+                Cancel Process
+            </a>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-[#f3f3f3] dark:bg-slate-900 py-12 px-8 mt-20 border-t border-[#e7bdb9]/20">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-[0.75rem] font-['Inter'] text-[#5f5e5e] dark:text-slate-400 text-center md:text-left">
+                © 2024 National Registry of Identification and Civil Status (RENIEC) - Peru
+            </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-[0.75rem] font-['Inter'] text-[#5f5e5e] dark:text-slate-400 hover:text-[#D91023] transition-colors" href="#">Privacy Policy</a>
+<a class="text-[0.75rem] font-['Inter'] text-[#5f5e5e] dark:text-slate-400 hover:text-[#D91023] transition-colors" href="#">Terms of Service</a>
+<a class="text-[0.75rem] font-['Inter'] text-[#5f5e5e] dark:text-slate-400 hover:text-[#D91023] transition-colors" href="#">Legal Notice</a>
+<a class="text-[0.75rem] font-['Inter'] text-[#5f5e5e] dark:text-slate-400 hover:text-[#D91023] transition-colors" href="#">Transparency Portal</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>National Registry - Biometric Verification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "surface-tint": "#c0001a",
+                "on-secondary-container": "#656464",
+                "tertiary-fixed-dim": "#92ccff",
+                "surface-container-lowest": "#ffffff",
+                "surface-dim": "#dadada",
+                "on-surface-variant": "#5d3f3c",
+                "outline": "#926e6b",
+                "on-tertiary-container": "#e7f2ff",
+                "tertiary": "#005a89",
+                "on-primary-fixed": "#410003",
+                "error-container": "#ffdad6",
+                "primary-container": "#d91023",
+                "secondary": "#5f5e5e",
+                "on-background": "#1a1c1c",
+                "secondary-container": "#e4e2e1",
+                "on-tertiary-fixed": "#001d31",
+                "on-error-container": "#93000a",
+                "background": "#f9f9f9",
+                "tertiary-fixed": "#cce5ff",
+                "on-surface": "#1a1c1c",
+                "surface-bright": "#f9f9f9",
+                "primary-fixed-dim": "#ffb3ad",
+                "surface-container-low": "#f3f3f3",
+                "primary": "#ad0017",
+                "on-secondary": "#ffffff",
+                "inverse-surface": "#2f3131",
+                "secondary-fixed": "#e4e2e1",
+                "on-tertiary": "#ffffff",
+                "outline-variant": "#e7bdb9",
+                "surface": "#f9f9f9",
+                "on-tertiary-fixed-variant": "#004b73",
+                "inverse-primary": "#ffb3ad",
+                "surface-container-highest": "#e2e2e2",
+                "error": "#ba1a1a",
+                "on-primary-fixed-variant": "#930011",
+                "on-secondary-fixed": "#1b1c1c",
+                "primary-fixed": "#ffdad6",
+                "surface-container": "#eeeeee",
+                "tertiary-container": "#0073ae",
+                "on-primary": "#ffffff",
+                "on-secondary-fixed-variant": "#474747",
+                "surface-container-high": "#e8e8e8",
+                "secondary-fixed-dim": "#c8c6c6",
+                "on-error": "#ffffff",
+                "inverse-on-surface": "#f1f1f1",
+                "surface-variant": "#e2e2e2",
+                "on-primary-container": "#ffecea"
+              },
+              fontFamily: {
+                "headline": ["Public Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .voter-seal-gradient {
+            background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+        }
+        .glass-header {
+            background-color: rgba(249, 249, 249, 0.8);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col">
+<!-- TopNavBar (Updated to match SCREEN_7) -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">National Registry</div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-medium text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Home</a>
+<a class="text-red-700 dark:text-red-500 font-semibold border-b-2 border-red-700 pb-1" href="#">Verify</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Help</a>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300 cursor-pointer hover:opacity-80 transition-opacity" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="flex-grow pt-32 pb-20 px-6 max-w-6xl mx-auto w-full">
+<!-- Stepper Component (Updated to match SCREEN_7) -->
+<div class="mb-12 flex items-center justify-start gap-4">
+<!-- Step 1: Completed -->
+<div class="flex items-center gap-2">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-tertiary text-white text-xs font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-label font-bold text-secondary uppercase tracking-widest">Step 1: Identity</span>
+</div>
+<!-- Separator -->
+<div class="h-[2px] w-12 bg-surface-container-highest"></div>
+<!-- Step 2: Active -->
+<div class="flex items-center gap-2">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white text-xs font-bold ring-4 ring-primary-fixed">2</span>
+<span class="text-sm font-label font-bold text-on-surface uppercase tracking-widest">Step 2: Biometrics</span>
+</div>
+<!-- Separator -->
+<div class="h-[2px] w-12 bg-surface-container-highest"></div>
+<!-- Step 3: Upcoming -->
+<div class="flex items-center gap-2">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-surface-container-highest text-secondary text-xs font-bold">3</span>
+<span class="text-sm font-label font-bold text-secondary uppercase tracking-widest">Step 3: Confirmation</span>
+</div>
+</div>
+<!-- Editorial Header Section -->
+<div class="max-w-3xl mb-12">
+<h1 class="font-headline font-bold text-5xl text-on-surface tracking-tight mb-4 leading-tight">
+            Select Biometric Method
+        </h1>
+<p class="font-body text-lg text-secondary leading-relaxed max-w-2xl">
+            Choose the method you wish to use to verify your identity against the national records. This ensures high-security standards for your participation.
+        </p>
+</div>
+<!-- Bento Grid / Dual Cards -->
+<div class="grid md:grid-cols-2 gap-8 mb-16">
+<!-- Facial Recognition Card -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-10 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[120px]" data-icon="face">face</span>
+</div>
+<div class="relative z-10 h-full flex flex-col items-start">
+<div class="w-16 h-16 bg-primary-fixed rounded-lg flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="face">face</span>
+</div>
+<h3 class="font-headline font-semibold text-2xl mb-4">Facial Recognition</h3>
+<p class="text-secondary mb-10 leading-relaxed">
+                    Verify your identity using the device's camera. Our secure algorithm compares your facial markers with the Registry's database in real-time.
+                </p>
+<div class="mt-auto w-full">
+<button class="voter-seal-gradient text-on-primary w-full py-4 rounded-lg font-semibold tracking-wide flex items-center justify-center gap-2 group-hover:scale-[1.02] transition-transform">
+                        Select Facial Scan
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Fingerprint Scan Card -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-10 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[120px]" data-icon="fingerprint">fingerprint</span>
+</div>
+<div class="relative z-10 h-full flex flex-col items-start">
+<div class="w-16 h-16 bg-primary-fixed rounded-lg flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="fingerprint">fingerprint</span>
+</div>
+<h3 class="font-headline font-semibold text-2xl mb-4">Fingerprint Scan</h3>
+<p class="text-secondary mb-10 leading-relaxed">
+                    Use the connected biometric peripheral to scan your right index finger. This provides the highest level of institutional verification.
+                </p>
+<div class="mt-auto w-full">
+<button class="voter-seal-gradient text-on-primary w-full py-4 rounded-lg font-semibold tracking-wide flex items-center justify-center gap-2 group-hover:scale-[1.02] transition-transform">
+                        Select Fingerprint Scan
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="flex justify-center">
+<button class="text-secondary font-medium hover:text-primary transition-colors flex items-center gap-2 px-6 py-3 hover:bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-lg">cancel</span>
+            Cancel Process
+        </button>
+</div>
+</main>
+<!-- Footer (Updated to match SCREEN_7) -->
+<footer class="w-full py-12 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<div class="font-bold text-slate-900 dark:text-white">National Registry</div>
+<div class="font-['Inter'] text-xs text-slate-500 dark:text-slate-400">© 2024 National Registry of Peru. All rights reserved.</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-red-600 font-['Inter'] text-xs transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-red-600 font-['Inter'] text-xs transition-colors" href="#">Transparency</a>
+<a class="text-slate-500 hover:text-red-600 font-['Inter'] text-xs transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

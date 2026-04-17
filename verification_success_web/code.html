@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#92ccff",
+              "surface-container-low": "#f3f3f3",
+              "surface-container-highest": "#e2e2e2",
+              "outline": "#926e6b",
+              "on-error-container": "#93000a",
+              "surface-tint": "#c0001a",
+              "error-container": "#ffdad6",
+              "surface-dim": "#dadada",
+              "secondary": "#5f5e5e",
+              "on-tertiary-fixed-variant": "#004b73",
+              "secondary-fixed-dim": "#c8c6c6",
+              "primary-fixed": "#ffdad6",
+              "secondary-fixed": "#e4e2e1",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-container": "#eeeeee",
+              "surface-bright": "#f9f9f9",
+              "on-secondary-container": "#656464",
+              "tertiary-fixed": "#cce5ff",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f1f1f1",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e8e8e8",
+              "on-surface-variant": "#5d3f3c",
+              "on-primary-container": "#ffecea",
+              "tertiary": "#005a89",
+              "on-tertiary-container": "#e7f2ff",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-container": "#0073ae",
+              "surface": "#f9f9f9",
+              "secondary-container": "#e4e2e1",
+              "background": "#f9f9f9",
+              "outline-variant": "#e7bdb9",
+              "on-primary": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "on-error": "#ffffff",
+              "surface-variant": "#e2e2e2",
+              "inverse-primary": "#ffb3ad",
+              "on-tertiary-fixed": "#001d31",
+              "on-primary-fixed-variant": "#930011",
+              "primary-container": "#d91023",
+              "on-background": "#1a1c1c",
+              "primary-fixed-dim": "#ffb3ad",
+              "primary": "#ad0017",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .voters-seal-gradient {
+        background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+      }
+      .glass-effect {
+        backdrop-filter: blur(24px);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-red-700 dark:text-red-500 font-headline">National Registry</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-['Public_Sans'] font-medium text-sm tracking-tight text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Home</a>
+<a class="font-['Public_Sans'] font-semibold text-sm tracking-tight text-red-700 dark:text-red-500 border-b-2 border-red-700 pb-1" href="#">Verify</a>
+<a class="font-['Public_Sans'] font-medium text-sm tracking-tight text-slate-600 dark:text-slate-400 hover:text-red-600 transition-colors" href="#">Help</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-600 hover:opacity-80 transition-opacity" data-icon="account_circle">account_circle</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto w-full">
+<!-- Success Header -->
+<section class="flex flex-col items-center text-center mb-16">
+<div class="w-24 h-24 rounded-full bg-tertiary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary text-6xl" style="font-variation-settings: 'wght' 600;">check_circle</span>
+</div>
+<h1 class="font-headline text-display-lg text-on-surface font-bold tracking-tight mb-4 leading-tight">Identity Successfully Verified</h1>
+<p class="text-secondary text-lg max-w-2xl mx-auto">Your biological and digital credentials have been authenticated against the National Registry Database. Your eligibility for the upcoming electoral process is confirmed.</p>
+</section>
+<!-- Asymmetric Result Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left: Digital Ledger Card -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_40px_40px_-15px_rgba(0,0,0,0.06)] relative overflow-hidden border border-outline-variant/20">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[12rem]" data-icon="verified_user">verified_user</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-8">
+<span class="bg-tertiary text-on-tertiary text-[10px] font-bold px-2 py-0.5 rounded tracking-widest uppercase">Official Record</span>
+<div class="h-px flex-grow bg-surface-container-highest"></div>
+</div>
+<div class="space-y-8">
+<div>
+<label class="font-label text-label-md text-secondary block mb-1 uppercase tracking-wider">Full Legal Name</label>
+<div class="font-headline text-2xl font-semibold text-on-surface">Andrés Luis Rivera</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<label class="font-label text-label-md text-secondary block mb-1 uppercase tracking-wider">DNI Number</label>
+<div class="font-headline text-xl font-medium tracking-widest text-on-surface">45***892</div>
+</div>
+<div>
+<label class="font-label text-label-md text-secondary block mb-1 uppercase tracking-wider">Status</label>
+<div class="flex items-center gap-2 text-tertiary font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                        ACTIVE
+                                    </div>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container">
+<div class="flex items-center gap-4 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="how_to_vote">how_to_vote</span>
+<div>
+<div class="font-bold text-on-surface">Verified for 2026 Elections</div>
+<div class="text-xs text-secondary">Authorized for Digital and In-Person Balloting</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Action Column -->
+<div class="lg:col-span-5 space-y-6">
+<div class="bg-surface-container-low rounded-xl p-8">
+<h3 class="font-headline text-title-lg font-bold mb-4">Next Step</h3>
+<p class="text-body-md text-secondary mb-8 leading-relaxed">Identity verification is the final security layer. You are now authorized to access the digital voting chamber for the upcoming session.</p>
+<button class="w-full voters-seal-gradient text-on-primary py-5 rounded-lg font-bold text-lg flex items-center justify-center gap-3 shadow-lg hover:opacity-90 transition-all active:scale-[0.98]">
+                        Proceed to Digital Ballot
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="info">info</span>
+<p class="text-xs text-secondary leading-relaxed">
+                                Your session will remain active for 15 minutes. Ensure you are in a private environment before proceeding to the ballot box to maintain the secrecy of your vote.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Secondary Support Card -->
+<div class="bg-white border border-outline-variant/10 rounded-xl p-6 flex items-center justify-between hover:bg-surface-container-lowest transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="print">print</span>
+</div>
+<span class="font-medium text-on-surface">Download Verification Receipt</span>
+</div>
+<span class="material-symbols-outlined text-secondary group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Institutional Progress Stepper -->
+<div class="mt-24 max-w-4xl mx-auto">
+<div class="flex items-center justify-between relative">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-container-highest -z-10 -translate-y-1/2"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xl" data-icon="check">check</span>
+</div>
+<span class="text-[10px] font-bold text-tertiary uppercase tracking-tighter">Registration</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xl" data-icon="check">check</span>
+</div>
+<span class="text-[10px] font-bold text-tertiary uppercase tracking-tighter">Biometrics</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md ring-4 ring-primary/10">
+<span class="material-symbols-outlined text-xl" data-icon="verified_user">verified_user</span>
+</div>
+<span class="text-[10px] font-bold text-primary uppercase tracking-tighter">Verification</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl" data-icon="ballot">ballot</span>
+</div>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-tighter">Ballot</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<div class="font-['Inter'] text-xs text-slate-500 dark:text-slate-400">© 2024 National Registry of Peru. All rights reserved.</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-xs text-slate-500 hover:text-red-600 transition-colors" href="#">Privacy</a>
+<a class="font-['Inter'] text-xs text-slate-500 hover:text-red-600 transition-colors" href="#">Transparency</a>
+<a class="font-['Inter'] text-xs text-slate-500 hover:text-red-600 transition-colors" href="#">Contact</a>
+</div>
+<div class="font-bold text-slate-900 dark:text-white font-headline">National Registry</div>
+</div>
+</footer>
+</body></html>

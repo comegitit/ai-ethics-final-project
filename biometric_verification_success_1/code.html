@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "tertiary-fixed-dim": "#92ccff",
+              "on-tertiary-fixed": "#001d31",
+              "on-surface": "#1a1c1c",
+              "on-primary-fixed-variant": "#930011",
+              "secondary": "#5f5e5e",
+              "surface-container-highest": "#e2e2e2",
+              "surface-container-high": "#e8e8e8",
+              "secondary-fixed-dim": "#c8c6c6",
+              "on-primary-container": "#ffecea",
+              "on-error": "#ffffff",
+              "surface": "#f9f9f9",
+              "outline-variant": "#e7bdb9",
+              "surface-container": "#eeeeee",
+              "tertiary-fixed": "#cce5ff",
+              "primary-fixed": "#ffdad6",
+              "on-background": "#1a1c1c",
+              "on-surface-variant": "#5d3f3c",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "primary": "#ad0017",
+              "tertiary-container": "#0073ae",
+              "surface-variant": "#e2e2e2",
+              "on-tertiary-container": "#e7f2ff",
+              "primary-fixed-dim": "#ffb3ad",
+              "on-primary-fixed": "#410003",
+              "surface-container-low": "#f3f3f3",
+              "on-secondary-container": "#656464",
+              "surface-tint": "#c0001a",
+              "surface-container-lowest": "#ffffff",
+              "outline": "#926e6b",
+              "tertiary": "#005a89",
+              "surface-bright": "#f9f9f9",
+              "secondary-container": "#e4e2e1",
+              "secondary-fixed": "#e4e2e1",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#474747",
+              "inverse-primary": "#ffb3ad",
+              "background": "#f9f9f9",
+              "inverse-on-surface": "#f1f1f1",
+              "on-secondary-fixed": "#1b1c1c",
+              "primary-container": "#d91023",
+              "on-tertiary": "#ffffff",
+              "surface-dim": "#dadada",
+              "inverse-surface": "#2f3131",
+              "on-tertiary-fixed-variant": "#004b73"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .voter-seal-gradient {
+        background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<nav class="w-full top-0 border-none bg-[#f9f9f9] dark:bg-slate-950 sticky z-50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-[#ad0017] dark:text-red-600 font-headline uppercase">
+                National Voter Registry
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-headline text-sm font-medium tracking-tight">
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:text-[#ad0017] transition-colors duration-200" href="#">Dashboard</a>
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:text-[#ad0017] transition-colors duration-200" href="#">Registry Status</a>
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:text-[#ad0017] transition-colors duration-200" href="#">Resources</a>
+<button class="voter-seal-gradient text-on-primary px-6 py-2 rounded-lg font-semibold active:opacity-80 transition-all shadow-sm">
+                    Register Now
+                </button>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[#5f5e5e] text-2xl cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8 py-12">
+<!-- Institutional Progress Stepper -->
+<div class="mb-16">
+<div class="flex items-center justify-between max-w-3xl mx-auto relative">
+<!-- Progress Line -->
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-container-highest -translate-y-1/2 z-0"></div>
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-tertiary -translate-y-1/2 z-0" style="width: 100%;"></div>
+<!-- Step 1: IDENTITY -->
+<div class="relative z-10 flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label text-[10px] font-bold tracking-widest text-tertiary uppercase">Identity</span>
+</div>
+<!-- Step 2: BIOMETRICS -->
+<div class="relative z-10 flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label text-[10px] font-bold tracking-widest text-tertiary uppercase">Biometrics</span>
+</div>
+<!-- Step 3: CONFIRMATION -->
+<div class="relative z-10 flex flex-col items-center gap-3">
+<div class="w-12 h-12 rounded-full voter-seal-gradient text-on-primary flex items-center justify-center shadow-lg ring-4 ring-surface">
+<span class="material-symbols-outlined text-2xl" data-icon="how_to_reg">how_to_reg</span>
+</div>
+<span class="font-label text-[10px] font-bold tracking-widest text-primary uppercase">Confirmation</span>
+</div>
+</div>
+</div>
+<!-- Success Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left: Success Message & Status -->
+<div class="lg:col-span-7 space-y-8">
+<div class="bg-surface-container-low rounded-xl p-8 md:p-12 text-left relative overflow-hidden">
+<!-- Subtle watermark-like background icon -->
+<span class="material-symbols-outlined absolute -right-8 -bottom-8 text-surface-container text-[200px] opacity-30 select-none pointer-events-none" data-icon="verified">verified</span>
+<div class="relative z-10">
+<div class="inline-flex items-center justify-center w-20 h-20 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-full mb-8">
+<span class="material-symbols-outlined text-5xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h1 class="font-headline text-3xl md:text-4xl font-bold tracking-tight text-on-surface mb-6 leading-tight">
+                            Biometric Verification <br class="hidden md:block"/> Successful.
+                        </h1>
+<p class="text-secondary text-lg max-w-xl font-body leading-relaxed">
+                            Your identity has been confirmed against the data on your DNI chip. The digital ledger has been updated for this session.
+                        </p>
+</div>
+</div>
+<!-- Action Section -->
+<div class="flex flex-col gap-4 max-w-md">
+<button class="voter-seal-gradient text-on-primary py-4 px-8 rounded-lg font-bold text-lg shadow-xl hover:shadow-2xl active:opacity-90 transition-all flex items-center justify-center gap-3 group">
+                        PROCEED TO VOTE
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-container-high text-secondary py-3 px-8 rounded-lg font-medium text-sm hover:text-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+                        Cancel Process
+                    </button>
+</div>
+</div>
+<!-- Right: User Data Card (Asymmetric Layout) -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-lowest border border-outline-variant/20 rounded-xl p-8 shadow-sm">
+<div class="flex items-start justify-between mb-8">
+<div>
+<h2 class="font-headline text-xl font-bold text-on-surface">Verified Identity</h2>
+<p class="font-label text-[10px] text-secondary tracking-widest mt-1">DNI DIGITAL RECORD</p>
+</div>
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden">
+<img alt="User portrait" class="w-full h-full object-cover grayscale" data-alt="Close-up studio portrait of a serious middle-aged Peruvian man for official identification document, neutral grey background, high clarity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdyS31yQdTXFGJHeMY-ygqxMly5AGH5RyVLaay5JvzmrDYtS4eK3EojTi_yQdrFEwWV3A5_8IbrSgmwG1cuEca3PddOfKSFh5M2Q0STZJY4_QiBDAHfCFBrZw9AcpqxjVKpY4Lvb7k8vZsxVIH25sjhx9sd4ihCGkxjMpz4dIhwN2MXzAuRlYlVy1JimjVkdNoiRlyvmwJHt8H2eoBkhYYshRQSF0spNj9MP6gmofls4UlMXxk-EZCro5obfbCzbAZ7aqlcw1ZyNrG"/>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] text-secondary uppercase font-bold">Full Name</span>
+<span class="text-lg font-semibold text-on-surface">MIGUEL ÁNGEL RODRÍGUEZ QUISPE</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] text-secondary uppercase font-bold">DNI Number</span>
+<span class="text-lg font-semibold text-on-surface">47291038</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] text-secondary uppercase font-bold">Verification Date</span>
+<span class="text-lg font-semibold text-on-surface">Oct 24, 2024</span>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<span class="text-xs font-medium text-secondary">Authenticated via Biometric Sensor 7.2v</span>
+</div>
+</div>
+</div>
+<!-- Decorative National Element -->
+<div class="mt-8 p-6 bg-surface-container rounded-lg flex items-center gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl" data-icon="gavel">gavel</span>
+</div>
+<div>
+<p class="text-[11px] font-bold text-on-surface uppercase tracking-tight">Electoral Integrity</p>
+<p class="text-xs text-secondary leading-tight mt-1">This transaction is protected by the National Election Commission encryption protocols.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-4 bg-[#f3f3f3] dark:bg-slate-900 mt-24">
+<div class="font-public-sans font-bold text-[#5f5e5e] uppercase tracking-tighter">
+            National Election Commission
+        </div>
+<div class="flex flex-wrap justify-center gap-6 font-inter text-xs font-regular">
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:underline hover:text-[#ad0017] transition-all" href="#">Privacy Policy</a>
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:underline hover:text-[#ad0017] transition-all" href="#">Terms of Service</a>
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:underline hover:text-[#ad0017] transition-all" href="#">Accessibility Statement</a>
+<a class="text-[#5f5e5e] dark:text-slate-400 hover:underline hover:text-[#ad0017] transition-all" href="#">Contact Registry</a>
+</div>
+<div class="text-[#5f5e5e] dark:text-slate-400 text-[10px] md:text-right">
+            © 2024 National Election Commission. All rights reserved.
+        </div>
+</footer>
+</body></html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#474747",
+              "on-primary": "#ffffff",
+              "on-error": "#ffffff",
+              "inverse-primary": "#ffb3ad",
+              "outline": "#926e6b",
+              "surface-bright": "#f9f9f9",
+              "secondary": "#5f5e5e",
+              "tertiary-fixed-dim": "#92ccff",
+              "on-tertiary-fixed": "#001d31",
+              "tertiary": "#005a89",
+              "surface-container-highest": "#e2e2e2",
+              "inverse-on-surface": "#f1f1f1",
+              "on-primary-container": "#ffecea",
+              "tertiary-fixed": "#cce5ff",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e2e2e2",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-container-low": "#f3f3f3",
+              "surface-container": "#eeeeee",
+              "secondary-container": "#e4e2e1",
+              "primary": "#ad0017",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#004b73",
+              "primary-fixed": "#ffdad6",
+              "on-primary-fixed-variant": "#930011",
+              "primary-fixed-dim": "#ffb3ad",
+              "on-secondary-container": "#656464",
+              "surface-dim": "#dadada",
+              "secondary-fixed": "#e4e2e1",
+              "on-background": "#1a1c1c",
+              "tertiary-container": "#0073ae",
+              "error": "#ba1a1a",
+              "on-surface": "#1a1c1c",
+              "surface-tint": "#c0001a",
+              "on-surface-variant": "#5d3f3c",
+              "on-tertiary-container": "#e7f2ff",
+              "error-container": "#ffdad6",
+              "outline-variant": "#e7bdb9",
+              "on-primary-fixed": "#410003",
+              "primary-container": "#d91023",
+              "background": "#f9f9f9",
+              "surface": "#f9f9f9",
+              "surface-container-high": "#e8e8e8",
+              "inverse-surface": "#2f3131",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#c8c6c6"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .voter-seal-gradient {
+            background: linear-gradient(135deg, #ad0017 0%, #d91023 100%);
+        }
+        .ghost-border {
+            border: 1px solid rgba(231, 189, 185, 0.2);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+        h1, h2, h3 {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-white/80 backdrop-blur-xl shadow-sm shadow-black/5 flex justify-between items-center px-6 py-4 max-w-7xl mx-auto docked full-width top-0 sticky z-50 w-full">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold text-[#D91023] uppercase tracking-widest font-['Public_Sans']">Portal Electoral Nacional</span>
+</div>
+<nav class="hidden md:flex items-center space-y-0 space-x-8">
+<a class="text-zinc-600 hover:text-[#D91023] transition-colors font-['Public_Sans'] tracking-tight" href="#">Inicio</a>
+<a class="text-zinc-600 hover:text-[#D91023] transition-colors font-['Public_Sans'] tracking-tight" href="#">Padrón</a>
+<a class="text-zinc-600 hover:text-[#D91023] transition-colors font-['Public_Sans'] tracking-tight" href="#">Resultados</a>
+<a class="text-zinc-600 hover:text-[#D91023] transition-colors font-['Public_Sans'] tracking-tight" href="#">Ayuda</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 text-zinc-600 hover:bg-zinc-50 rounded-full transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</button>
+<button class="p-2 text-zinc-600 hover:bg-zinc-50 rounded-full transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</button>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container ml-2">
+<img alt="Escudo Nacional de Perú" data-alt="Official national seal of Peru featuring the coat of arms on a clean white background with subtle red accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK2oDNRO-GAtpxbBYresd7BNRbYS5GgHeMMfIctDif_2M_rIOOdb8ddqB8ARXdfDSpUlLdXU3MnfSpH3fRlXi9zRVSSr1hPUuyehgyzEq3ZnW6kiiZw7pqSUI_SPNcPq9wt8yY8EU8b10PMjYlDFAREX-PuLaV7nLPnKA8z81MWNWJlts9hM71PQgp3V24sZ7onw8VrT6-LYj9VqZTrmtR-cgiLFkXqkkMV78AdSw62anIoVKJn8Mlg9EkvULHDFqo3VNzWuEdspmY"/>
+</div>
+</div>
+</header>
+<div class="flex-grow flex">
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col p-4 space-y-2 bg-[#f9f9f9] h-screen w-64 border-r border-transparent font-['Inter'] text-sm">
+<div class="mb-8 px-4 py-2">
+<p class="font-bold text-[#D91023]">Identificación de Elector</p>
+<p class="text-zinc-500 text-xs">Documento Nacional de Identidad</p>
+</div>
+<nav class="flex-grow space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:bg-zinc-100 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+<span>Identidad</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white text-[#ad0017] font-bold rounded-lg shadow-sm" href="#">
+<span class="material-symbols-outlined" data-icon="face">face</span>
+<span>Biometría</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:bg-zinc-100 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="how_to_vote">how_to_vote</span>
+<span>Mesa de Votación</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:bg-zinc-100 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>Candidatos</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:bg-zinc-100 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span>Histórico</span>
+</a>
+</nav>
+<button class="mt-auto mx-4 mb-4 text-[#D91023] font-semibold text-left flex items-center gap-2 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                Cerrar Sesión
+            </button>
+</aside>
+<!-- Main Content (Canvas) -->
+<main class="flex-grow bg-surface overflow-y-auto">
+<div class="max-w-5xl mx-auto px-8 py-12">
+<!-- Editorial Header -->
+<section class="mb-16">
+<span class="text-primary font-bold tracking-widest text-[0.75rem] uppercase mb-4 block">Security Protocol 04-B</span>
+<h1 class="text-[3.5rem] font-bold text-on-surface leading-tight tracking-tight mb-4">Biometric Verification</h1>
+<p class="text-secondary text-lg max-w-2xl">Ensure your environment is well-lit. Position your face within the frame or place your primary finger on the scanner to proceed with identity confirmation.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Scanning Island (Asymmetric Layout) -->
+<div class="lg:col-span-7 space-y-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm relative overflow-hidden ghost-border">
+<!-- Visual Frame for Scanning -->
+<div class="aspect-square w-full max-w-md mx-auto relative flex items-center justify-center rounded-lg bg-surface-container-low overflow-hidden">
+<!-- Simulated Scanner Overlay -->
+<div class="absolute inset-0 border-[16px] border-surface-container-lowest opacity-40 z-10 pointer-events-none"></div>
+<div class="absolute top-4 left-4 w-12 h-12 border-t-4 border-l-4 border-primary rounded-tl-lg z-20"></div>
+<div class="absolute top-4 right-4 w-12 h-12 border-t-4 border-r-4 border-primary rounded-tr-lg z-20"></div>
+<div class="absolute bottom-4 left-4 w-12 h-12 border-b-4 border-l-4 border-primary rounded-bl-lg z-20"></div>
+<div class="absolute bottom-4 right-4 w-12 h-12 border-b-4 border-r-4 border-primary rounded-br-lg z-20"></div>
+<!-- Active Scan Indicator (Visual only) -->
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-primary/40 shadow-[0_0_15px_#ad0017] z-30"></div>
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="high-tech digital scanning interface with holographic grid and facial recognition nodes in soft blue and white tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClGf60ei_vs_lV3dS-OSRI3oUWwEp4xuQOeZmBdt5j6YUBcLBxrWES2MwTRNBUJQ59s92zQWpBdAY3Z3ulpU7uj-ZIMFG7OqN1NfuydpEmYQMiOV6E4Z9kLU6yJGvet6i5UWGdVttP21V9ozYXmLFePBd9hn612V5QMJvcbvb6tf8k7sPVaGIytsYFABFhSteR6E9zLhYlJlCltuCoZNz_jTEAHR3TBQA60tvQ05xwNfV59g8RYKNw4w5b0cKKQNrjxrl2J5R1vGpF"/>
+</div>
+<div class="mt-8 flex justify-center gap-6">
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 rounded-full flex items-center justify-center bg-primary text-on-primary shadow-lg transition-transform group-hover:scale-105">
+<span class="material-symbols-outlined text-3xl" data-icon="face">face</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-primary">Facial Match</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-14 h-14 rounded-full flex items-center justify-center bg-surface-container-high text-secondary transition-transform group-hover:scale-105">
+<span class="material-symbols-outlined text-3xl" data-icon="fingerprint">fingerprint</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-secondary">Fingerprint</span>
+</button>
+</div>
+</div>
+<!-- Instruction Island -->
+<div class="bg-surface-container-low p-6 rounded-xl space-y-4">
+<h3 class="font-headline text-lg font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="info">info</span>
+                                Best Practices
+                            </h3>
+<ul class="space-y-3 text-sm text-secondary">
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">01.</span>
+<span>Remove any accessories that may obstruct your face, including sunglasses or masks.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">02.</span>
+<span>Ensure your background is neutral and free of other people.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">03.</span>
+<span>Keep your device at eye level and maintain a steady position for 3 seconds.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Meta/Status Island (Offset Asymmetry) -->
+<div class="lg:col-span-5 space-y-8 lg:mt-12">
+<div class="bg-surface-container-lowest p-8 rounded-xl ghost-border">
+<h2 class="text-xl font-bold mb-6">Identity Status</h2>
+<!-- Progress Stepper -->
+<div class="space-y-8 relative">
+<div class="absolute left-4 top-2 bottom-2 w-px bg-surface-container-highest"></div>
+<div class="flex items-center gap-6 relative">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-on-primary z-10">
+<span class="material-symbols-outlined text-sm" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="font-bold text-sm">System Ready</p>
+<p class="text-xs text-secondary uppercase">Completed 09:41 AM</p>
+</div>
+</div>
+<div class="flex items-center gap-6 relative">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary z-10 shadow-[0_0_10px_rgba(173,0,23,0.3)]">
+<div class="w-2 h-2 bg-white rounded-full"></div>
+</div>
+<div>
+<p class="font-bold text-sm">Waiting for Biometric Input</p>
+<p class="text-xs text-primary font-medium uppercase">Active Now</p>
+</div>
+</div>
+<div class="flex items-center gap-6 relative opacity-40">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary z-10">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+</div>
+<div>
+<p class="font-bold text-sm">Database Matching</p>
+<p class="text-xs text-secondary uppercase">Pending</p>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-surface-container-high">
+<button class="w-full voter-seal-gradient text-on-primary py-4 rounded-lg font-bold tracking-wide shadow-sm hover:opacity-90 active:scale-[0.98] transition-all">
+                                    START VERIFICATION
+                                </button>
+<button class="w-full mt-4 text-primary font-semibold py-2 text-sm hover:underline">
+                                    Try Alternative Method
+                                </button>
+</div>
+</div>
+<!-- Security Notice -->
+<div class="bg-primary-fixed p-6 rounded-xl">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-primary-fixed-variant" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+<div>
+<p class="text-on-primary-fixed-variant font-bold text-sm mb-1">Encrypted Transmission</p>
+<p class="text-on-primary-fixed-variant/80 text-xs">Your biometric data is processed in real-time and never stored permanently on this device. End-to-end encryption active.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-[#eeeeee] w-full py-8 px-6 mt-auto font-['Inter'] text-xs uppercase tracking-wider">
+<div class="bg-[#e2e2e2] h-[1px] w-full mb-8"></div>
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto w-full gap-4">
+<span class="text-zinc-400 font-medium">© 2024 Oficina Nacional de Procesos Electorales (ONPE) - Plataforma de Transparencia Institucional</span>
+<div class="flex gap-6">
+<a class="text-zinc-500 hover:text-[#D91023] underline transition-all" href="#">Términos y Condiciones</a>
+<a class="text-zinc-500 hover:text-[#D91023] underline transition-all" href="#">Privacidad</a>
+<a class="text-zinc-500 hover:text-[#D91023] underline transition-all" href="#">Contacto</a>
+<a class="text-zinc-500 hover:text-[#D91023] underline transition-all" href="#">Portal de Transparencia</a>
+</div>
+</div>
+</footer>
+</body></html>

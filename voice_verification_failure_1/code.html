@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voice Verification Failed - National Election Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e2e2e2",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#92ccff",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#c0001a",
+                    "on-tertiary-container": "#e7f2ff",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-tertiary-fixed-variant": "#004b73",
+                    "primary-fixed": "#ffdad6",
+                    "on-primary-container": "#ffecea",
+                    "on-surface": "#1a1c1c",
+                    "outline-variant": "#e7bdb9",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#e4e2e1",
+                    "primary-fixed-dim": "#ffb3ad",
+                    "tertiary-fixed": "#cce5ff",
+                    "surface-container": "#eeeeee",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary-fixed": "#001d31",
+                    "surface-bright": "#f9f9f9",
+                    "on-secondary-container": "#656464",
+                    "outline": "#926e6b",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#1a1c1c",
+                    "surface-variant": "#e2e2e2",
+                    "surface-container-low": "#f3f3f3",
+                    "tertiary-container": "#0073ae",
+                    "secondary": "#5f5e5e",
+                    "primary-container": "#d91023",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#e4e2e1",
+                    "background": "#f9f9f9",
+                    "on-primary-fixed": "#410003",
+                    "inverse-primary": "#ffb3ad",
+                    "on-surface-variant": "#5d3f3c",
+                    "tertiary": "#005a89",
+                    "on-secondary-fixed-variant": "#474747",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#930011",
+                    "secondary-fixed-dim": "#c8c6c6",
+                    "surface-dim": "#dadada",
+                    "inverse-surface": "#2f3131",
+                    "primary": "#ad0017",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Public Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px -15px rgba(26, 28, 28, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f9f9f9]/80 backdrop-blur-md dark:bg-gray-900/80 shadow-sm dark:shadow-none flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-2">
+<span class="text-xl font-bold tracking-tight text-[#d91023] font-headline">National Election Portal</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-gray-500 dark:text-gray-400 hover:text-[#ad0017] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<button class="text-gray-500 dark:text-gray-400 hover:text-[#ad0017] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Layout Container -->
+<div class="pt-16 min-h-screen flex">
+<!-- SideNavBar (Desktop) -->
+<aside class="hidden md:flex flex-col fixed left-0 top-16 h-[calc(100vh-64px)] w-64 bg-[#f3f3f3] dark:bg-gray-800 font-medium font-headline">
+<div class="p-6 border-b border-transparent">
+<h2 class="text-lg font-black text-[#d91023]">Voter Verification</h2>
+<p class="text-xs text-secondary uppercase tracking-widest mt-1">Institutional Ledger</p>
+</div>
+<nav class="flex-1 mt-4">
+<div class="flex items-center px-6 py-4 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300">
+<span class="material-symbols-outlined mr-3" data-icon="fingerprint">fingerprint</span>
+<span>Identity</span>
+</div>
+<!-- Active Tab: Biometrics -->
+<div class="flex items-center px-6 py-4 text-[#d91023] border-r-4 border-[#d91023] bg-white dark:bg-gray-700 transition-all duration-300">
+<span class="material-symbols-outlined mr-3" data-icon="mic">mic</span>
+<span>Biometrics</span>
+</div>
+<div class="flex items-center px-6 py-4 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300">
+<span class="material-symbols-outlined mr-3" data-icon="check_circle">check_circle</span>
+<span>Confirmation</span>
+</div>
+</nav>
+</aside>
+<!-- Content Canvas -->
+<main class="flex-1 md:ml-64 p-6 md:p-12 lg:p-20 bg-background">
+<!-- Grid Layout for Intentional Asymmetry -->
+<div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Context & Feedback -->
+<div class="lg:col-span-7 space-y-10">
+<div class="space-y-4">
+<span class="text-primary font-bold tracking-[0.2em] text-xs uppercase block">Biometric Verification Layer</span>
+<h1 class="font-headline font-bold text-4xl lg:text-5xl text-on-surface leading-tight tracking-tight">
+                            Voice Analysis <br/>Discrepancy Detected
+                        </h1>
+<p class="text-secondary text-lg max-w-lg leading-relaxed">
+                            The captured audio sample does not match the encrypted voice print associated with your DNI chip data.
+                        </p>
+</div>
+<!-- Visual Feedback Area -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-8 editorial-shadow border border-outline-variant/10">
+<!-- Waveform Visualization Mockup -->
+<div class="h-48 flex items-center justify-center gap-1">
+<div class="w-1 bg-primary/20 h-12 rounded-full"></div>
+<div class="w-1 bg-primary/30 h-24 rounded-full"></div>
+<div class="w-1 bg-error h-32 rounded-full"></div>
+<div class="w-1 bg-error h-40 rounded-full"></div>
+<div class="w-1 bg-error h-20 rounded-full"></div>
+<div class="w-1 bg-error h-36 rounded-full"></div>
+<div class="w-1 bg-error h-28 rounded-full"></div>
+<div class="w-1 bg-primary/30 h-16 rounded-full"></div>
+<div class="w-1 bg-primary/20 h-10 rounded-full"></div>
+<div class="w-1 bg-primary/10 h-6 rounded-full"></div>
+<!-- Error Overlay Overlay -->
+<div class="absolute inset-0 bg-error/5 flex flex-col items-center justify-center backdrop-blur-[1px]">
+<div class="bg-error text-on-error px-6 py-2 rounded-full font-headline font-bold text-sm tracking-widest shadow-lg mb-2">
+                                    VERIFICATION FAILED
+                                </div>
+<span class="material-symbols-outlined text-error text-4xl" data-icon="error" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+</div>
+</div>
+<!-- Instructions List -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-6 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-3 mb-3 text-tertiary">
+<span class="material-symbols-outlined" data-icon="record_voice_over">record_voice_over</span>
+<span class="font-bold text-sm uppercase tracking-wider">Speak Clearly</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Ensure you are in a quiet environment and recite the passphrase at a natural pace.</p>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-3 mb-3 text-tertiary">
+<span class="material-symbols-outlined" data-icon="memory">memory</span>
+<span class="font-bold text-sm uppercase tracking-wider">Chip Integrity</span>
+</div>
+<p class="text-sm text-secondary leading-relaxed">Comparison is performed against the digital signature stored within your physical identification.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Action Console -->
+<div class="lg:col-span-5">
+<div class="sticky top-24 space-y-6">
+<!-- Primary Action Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10">
+<h3 class="font-headline font-semibold text-xl mb-6">Required Actions</h3>
+<div class="space-y-4">
+<button class="w-full py-4 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-lg font-headline font-bold flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="replay">replay</span>
+                                    RETRY SCAN
+                                </button>
+<button class="w-full py-4 px-6 bg-surface-container-high text-primary rounded-lg font-headline font-semibold flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="swap_horiz">swap_horiz</span>
+                                    CHANGE METHOD
+                                </button>
+<button class="w-full py-4 px-6 text-secondary hover:text-on-surface font-headline font-medium flex items-center justify-center gap-2 transition-all">
+                                    CANCEL PROCESS
+                                </button>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container-high">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-tertiary mt-1" data-icon="info">info</span>
+<p class="text-xs text-secondary leading-normal">
+                                        If verification fails three consecutive times, your digital session will be locked for 15 minutes for security purposes.
+                                    </p>
+</div>
+</div>
+</div>
+<!-- Institutional Branding Visual -->
+<div class="h-40 rounded-xl overflow-hidden relative group">
+<img alt="security professional in a control room monitor gallery" class="w-full h-full object-cover" data-alt="Close-up of high-tech digital security interface showing authentication waveforms and institutional seals in red and white tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIaQy3lfBNl8GaIfrFttFXz_HtksuwgGNkXDg0rBgqcrA97AmJG7RsX7NXPmfV6ADQnufM7otBMsaPnNYk2ip9TLkDG3C4kXQcHwlcwEc5N6WoK8wf5Vz76dfOUIefC96ONRwUf58OiHxQELCp7KypsN_co0sSF77beJU-Mba4bJMM2YzIT6jAGEb7HhFhkPM_JUvFG31g8Z3S8r5WQ4ZSoNTWRseGpvG5u6hWqRXSL0dYY-f7SEa817mAhR1BZK3YBlNXCyhMczLi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-4">
+<p class="text-white text-[10px] font-bold uppercase tracking-widest">Election Security Bureau © 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full py-8 px-6 flex flex-col md:flex-row justify-between items-center gap-4 bg-[#f3f3f3] dark:bg-gray-900 font-['Inter'] text-xs uppercase tracking-widest text-[#d91023] dark:text-red-500">
+<div class="text-gray-500">
+            © 2024 National Election Commission. All Rights Reserved.
+        </div>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-black dark:hover:text-white transition-opacity" href="#">Privacy Policy</a>
+<a class="text-gray-500 hover:text-black dark:hover:text-white transition-opacity" href="#">Terms of Service</a>
+<a class="text-gray-500 hover:text-black dark:hover:text-white transition-opacity" href="#">Contact Support</a>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Biometric Verification | Peru National Election Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#001d44",
+              "primary-container": "#00326b",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#cfe6f2",
+              "surface-dim": "#c7dde9",
+              "background": "#f3faff",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#005312",
+              "on-secondary-container": "#4e6874",
+              "on-background": "#071e27",
+              "on-surface": "#071e27",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#002204",
+              "secondary-container": "#cbe7f5",
+              "surface-variant": "#cfe6f2",
+              "surface-container-high": "#d5ecf8",
+              "surface-container": "#dbf1fe",
+              "on-tertiary-container": "#5ead5c",
+              "inverse-primary": "#abc7ff",
+              "outline": "#737780",
+              "inverse-on-surface": "#dff4ff",
+              "outline-variant": "#c3c6d1",
+              "secondary-fixed-dim": "#afcbd8",
+              "tertiary": "#002504",
+              "primary-fixed": "#d7e2ff",
+              "surface-tint": "#255dad",
+              "on-primary-container": "#6b9bef",
+              "surface-bright": "#f3faff",
+              "primary-fixed-dim": "#abc7ff",
+              "tertiary-container": "#003d0b",
+              "secondary-fixed": "#cbe7f5",
+              "tertiary-fixed-dim": "#88d982",
+              "secondary": "#48626e",
+              "surface-container-low": "#e6f6ff",
+              "tertiary-fixed": "#a3f69c",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#00458f",
+              "on-surface-variant": "#43474f",
+              "on-error": "#ffffff",
+              "on-secondary-fixed": "#021f29",
+              "surface": "#f3faff",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#304a55",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#001b3f",
+              "inverse-surface": "#1e333c"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Public Sans"],
+              "label": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .biometric-overlay {
+            mask-image: radial-gradient(ellipse 60% 75% at 50% 50%, transparent 100%, black 100%);
+            -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 50%, transparent 99%, black 100%);
+        }
+        .scanner-line {
+            background: linear-gradient(to bottom, transparent, #a3f69c, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-[#f3faff] dark:bg-slate-950 flex justify-between items-center px-6 h-16 w-full sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<span class="text-lg font-black tracking-tight text-[#071e27] dark:text-slate-100">Peru National Election Portal</span>
+</div>
+<div class="flex items-center gap-4 text-[#001d44] dark:text-blue-400">
+<button class="material-symbols-outlined hover:bg-[#dbf1fe]/50 dark:hover:bg-slate-800 transition-colors p-2 rounded-full active:scale-95 duration-200" data-icon="account_balance">account_balance</button>
+<button class="material-symbols-outlined hover:bg-[#dbf1fe]/50 dark:hover:bg-slate-800 transition-colors p-2 rounded-full active:scale-95 duration-200" data-icon="help_outline">help_outline</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center px-6 py-8 md:py-12">
+<div class="max-w-4xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Instructions & Status -->
+<div class="lg:col-span-5 space-y-8">
+<div class="space-y-4">
+<h1 class="text-4xl font-black text-primary leading-tight tracking-tight font-headline">Identity<br/>Authentication</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed">Align your face within the frame for biometric matching. Ensure you are in a well-lit area without headwear or glasses.</p>
+</div>
+<!-- Bento Grid Status Cards -->
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-low p-5 rounded-full flex items-center gap-4 border-l-4 border-tertiary-fixed">
+<div class="bg-tertiary-fixed text-tertiary-container p-2 rounded-full">
+<span class="material-symbols-outlined block" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary">DNI Chip Data Loaded</p>
+<p class="text-xs text-on-surface-variant">Encrypted biometric keys active</p>
+</div>
+</div>
+<div class="bg-surface-container p-5 rounded-full flex items-center gap-4">
+<div class="bg-primary-fixed text-on-primary-fixed p-2 rounded-full">
+<span class="material-symbols-outlined block" data-icon="podium">podium</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-primary">Voter Eligibility</p>
+<p class="text-xs text-on-surface-variant">Confirmed for General Elections 2024</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-highest p-6 rounded-xl space-y-3">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-xl" data-icon="security">security</span>
+<span class="text-sm font-bold tracking-wide uppercase">Secure Environment</span>
+</div>
+<p class="text-xs text-on-secondary-container leading-relaxed">Your biometric data is processed locally on this device and encrypted using AES-256 protocols before transmission to the national registry.</p>
+</div>
+</div>
+<!-- Right Column: Biometric Capture Area -->
+<div class="lg:col-span-7 w-full flex flex-col items-center">
+<div class="relative w-full aspect-[4/5] max-w-md bg-on-background rounded-[2rem] overflow-hidden shadow-2xl border-8 border-surface-container-highest">
+<!-- Placeholder for Camera Feed -->
+<img alt="Biometric focus" class="absolute inset-0 w-full h-full object-cover opacity-60 grayscale" data-alt="Modern close-up portrait of a man looking directly into camera with neutral expression, high-end studio lighting, minimalist tech aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgHuWKw1UvJ0byCvpzGPcSN3k2OcqD4e9J1p7Si7DcmboACGToAjg0a_P_jgs9U_NgIAGLkiBvcjBzmnznajfWZZyV5tochU29KEbIW_eruXGlAubHLGtBPE5pSeYyGwRWEGjTc5qbcXarZpIVNJibO50NW20LlcsMT1TGm5Y_UjsU3S-7f_YmTg2MejsY5VQckn19-Mb3Oa5_hxZyUzvZn030Ggk_6R1Dw2Nw_nXBOVcDdJUqfMhhFAmmblar0RPQP6yjphFxm_pP"/>
+<!-- Biometric Guide Overlay -->
+<div class="absolute inset-0 biometric-overlay bg-primary/40 backdrop-blur-sm"></div>
+<!-- Oval Frame -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-[70%] h-[75%] border-2 border-dashed border-tertiary-fixed rounded-[100%] flex items-center justify-center relative">
+<!-- Animated Pulse Effect Simulation -->
+<div class="absolute inset-0 border-4 border-tertiary-fixed/30 rounded-[100%] scale-105"></div>
+<!-- Scanner Line Simulation -->
+<div class="absolute top-1/4 left-0 w-full h-0.5 scanner-line shadow-[0_0_15px_rgba(163,246,156,0.8)]"></div>
+</div>
+</div>
+<!-- HUD Elements -->
+<div class="absolute top-6 inset-x-0 flex justify-center">
+<div class="bg-on-background/60 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/10">
+<span class="text-tertiary-fixed text-xs font-bold tracking-widest uppercase">Scanning Face... 84%</span>
+</div>
+</div>
+<div class="absolute bottom-8 inset-x-8">
+<div class="flex justify-between items-end">
+<div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/5">
+<span class="material-symbols-outlined text-white/80 text-xl" data-icon="light_mode">light_mode</span>
+</div>
+<div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/5">
+<span class="material-symbols-outlined text-white/80 text-xl" data-icon="distance">distance</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Alternate Biometric Option -->
+<button class="mt-8 flex items-center gap-3 text-primary font-bold hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+<span>Switch to Fingerprint Scanning</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-t border-[#c3c6d1]/20 shadow-[0_-10px_40px_rgba(7,30,39,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#071e27]/60 dark:text-slate-500 px-5 py-1.5 hover:opacity-80 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-2xl" data-icon="home">home</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#071e27]/60 dark:text-slate-500 px-5 py-1.5 hover:opacity-80 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-2xl" data-icon="badge">badge</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">ID Scan</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#d7e2ff] dark:bg-blue-900/40 text-[#001d44] dark:text-blue-100 rounded-xl px-5 py-1.5 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-2xl" data-icon="fingerprint" style="font-variation-settings: 'FILL' 1;">fingerprint</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">Biometrics</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#071e27]/60 dark:text-slate-500 px-5 py-1.5 hover:opacity-80 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-2xl" data-icon="verified_user">verified_user</span>
+<span class="text-[10px] font-medium tracking-wide font-['Public_Sans']">Status</span>
+</div>
+</nav>
+<!-- Background Decoration -->
+<div class="fixed top-0 right-0 -z-10 w-1/3 h-full opacity-5 pointer-events-none">
+<svg class="h-full w-full" viewbox="0 0 100 100">
+<path class="text-primary" d="M0,50 Q25,0 50,50 T100,50" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<path class="text-primary" d="M0,60 Q25,10 50,60 T100,60" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<path class="text-primary" d="M0,70 Q25,20 50,70 T100,70" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</svg>
+</div>
+</body></html>

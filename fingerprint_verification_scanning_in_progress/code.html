@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fingerprint Verification | National Registry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#f9f9f9",
+              "secondary-container": "#e4e2e1",
+              "primary-fixed-dim": "#ffb3ad",
+              "surface": "#f9f9f9",
+              "on-tertiary": "#ffffff",
+              "on-background": "#1a1c1c",
+              "on-primary-fixed": "#410003",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f3f3f3",
+              "primary-fixed": "#ffdad6",
+              "on-surface": "#1a1c1c",
+              "on-tertiary-container": "#e7f2ff",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-primary-fixed-variant": "#930011",
+              "surface-container-highest": "#e2e2e2",
+              "surface-dim": "#dadada",
+              "tertiary-fixed": "#cce5ff",
+              "background": "#f9f9f9",
+              "primary-container": "#d91023",
+              "outline-variant": "#e7bdb9",
+              "surface-container-high": "#e8e8e8",
+              "primary": "#ad0017",
+              "tertiary": "#005a89",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "on-tertiary-fixed": "#001d31",
+              "outline": "#926e6b",
+              "on-tertiary-fixed-variant": "#004b73",
+              "tertiary-fixed-dim": "#92ccff",
+              "error-container": "#ffdad6",
+              "inverse-primary": "#ffb3ad",
+              "surface-container-lowest": "#ffffff",
+              "on-surface-variant": "#5d3f3c",
+              "secondary-fixed-dim": "#c8c6c6",
+              "on-error": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#ffecea",
+              "on-secondary-fixed-variant": "#474747",
+              "surface-variant": "#e2e2e2",
+              "secondary-fixed": "#e4e2e1",
+              "tertiary-container": "#0073ae",
+              "surface-tint": "#c0001a",
+              "on-error-container": "#93000a",
+              "surface-container": "#eeeeee",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#f1f1f1"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanning-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ad0017, transparent);
+            box-shadow: 0 0 15px #ad0017;
+            animation: scan 2s ease-in-out infinite;
+        }
+        @keyframes scan {
+            0% { top: 0%; }
+            50% { top: 100%; }
+            100% { top: 0%; }
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f9f9f9]/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 h-16 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="text-xl font-bold text-[#d91023] font-headline tracking-tight">National Registry</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-[#d91023] transition-colors duration-200 font-['Public_Sans'] tracking-tight" href="#">Home</a>
+<a class="text-[#d91023] font-semibold border-b-2 border-[#d91023] font-['Public_Sans'] tracking-tight" href="#">Verify</a>
+<a class="text-slate-600 hover:text-[#d91023] transition-colors duration-200 font-['Public_Sans'] tracking-tight" href="#">Help</a>
+<button class="bg-[#ad0017] text-white px-6 py-2 rounded-lg font-semibold active:opacity-80 transition-all">Sign In</button>
+</div>
+<button class="md:hidden text-secondary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-12 px-4 flex flex-col items-center">
+<!-- Progress Stepper -->
+<div class="w-full max-w-3xl mb-12">
+<div class="flex items-center justify-between relative">
+<!-- Progress Line -->
+<div class="absolute top-1/2 left-0 w-full h-1 bg-surface-container-highest -translate-y-1/2 z-0"></div>
+<div class="absolute top-1/2 left-0 w-1/2 h-1 bg-tertiary -translate-y-1/2 z-0"></div>
+<!-- Step 1: Completed -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-tertiary flex items-center justify-center text-white shadow-sm">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="text-[10px] font-bold font-headline tracking-widest text-tertiary">STEP 1: IDENTITY</span>
+</div>
+<!-- Step 2: Active -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md">
+<span class="material-symbols-outlined text-xl">fingerprint</span>
+</div>
+<span class="text-[10px] font-bold font-headline tracking-widest text-primary">STEP 2: BIOMETRICS</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-xl">verified</span>
+</div>
+<span class="text-[10px] font-bold font-headline tracking-widest text-secondary">STEP 3: CONFIRMATION</span>
+</div>
+</div>
+</div>
+<!-- Biometric Scanner Section -->
+<div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+<!-- Left: Scanning Area (Asymmetric Layout) -->
+<div class="flex flex-col items-center lg:items-end order-2 lg:order-1">
+<div class="relative group">
+<!-- Scanner Container -->
+<div class="w-[340px] h-[440px] bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex items-center justify-center border border-outline-variant/20 p-8">
+<div class="relative w-full h-full flex items-center justify-center">
+<img alt="Fingerprint scan" class="w-full h-auto opacity-40 grayscale contrast-125" data-alt="Close up of a human fingerprint pattern on a glass scanning surface with soft blue and red ambient laboratory lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqBm4_ljx0rLq6nmMJZQe4NjPNCTkDiXgGTmEAnSHNmyhB3GecsBRWSRsJ9nLIkX2wCSsZKcIH6QskeoUQHDmvPOYS80Z_Hp2HCd3xW-VTraASdUyNbU5yMg9tfNeU5pIhmaI3BepGrwru6TqUAkKcHdyDhVrlrjbVwST512QwhcW-aXnlsjzyml_AmqvTkcZWQy152kfvE_J3XeuiNlOOK-FzYf9hUOnHuF_8rUgSFISiDUj08V0RFUQGhVh-pgpuTXeyIV0RflnE"/>
+<!-- Scanning Overlay -->
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<div class="scanning-line absolute w-full left-0 z-20"></div>
+<div class="bg-primary/90 text-white px-4 py-1 rounded text-[10px] font-bold tracking-[0.2em] mb-4 z-30">SCANNING...</div>
+</div>
+</div>
+</div>
+<!-- Progress Bar Overlay -->
+<div class="absolute -bottom-6 left-0 w-full flex flex-col gap-2">
+<div class="flex justify-between items-end mb-1">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-tighter">Matching Algorithm Analysis</span>
+<span class="text-sm font-bold text-primary font-headline">65%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary transition-all duration-500" style="width: 65%;"></div>
+</div>
+</div>
+</div>
+<div class="mt-16 w-full max-w-[340px]">
+<button class="w-full bg-secondary text-white py-4 rounded-lg font-bold flex items-center justify-center gap-2 hover:opacity-90 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-xl">stop_circle</span>
+                        STOP SCAN
+                    </button>
+</div>
+</div>
+<!-- Right: Instructions & Actions -->
+<div class="flex flex-col gap-8 order-1 lg:order-2">
+<div class="flex flex-col gap-4">
+<span class="bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded-full text-[10px] font-bold w-fit tracking-wider">BIOMETRIC AUTHENTICATION</span>
+<h1 class="text-4xl lg:text-5xl font-extrabold font-headline leading-none text-on-surface tracking-tight">Verifying <br/>Fingerprint</h1>
+<p class="text-secondary body-md max-w-md leading-relaxed">
+                        Please keep your right index finger firmly on the sensor. The system is currently verifying your biometric signature against the encrypted records stored in the <span class="text-on-surface font-semibold underline decoration-primary/30">DNI chip database</span>.
+                    </p>
+</div>
+<div class="flex flex-col gap-4 pt-6 border-t border-outline-variant/10">
+<div class="flex items-start gap-4 p-4 rounded-lg bg-surface-container-low border-l-4 border-tertiary">
+<span class="material-symbols-outlined text-tertiary mt-0.5">info</span>
+<div>
+<p class="text-xs font-bold text-on-surface uppercase tracking-tight mb-1">Institutional Transparency</p>
+<p class="text-xs text-secondary leading-normal">This process is end-to-end encrypted. No biometric data is stored on this local terminal after the verification is complete.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 mt-4">
+<button class="w-full border-2 border-primary text-primary bg-white py-3 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-xl">face</span>
+                            Change to Facial Verification
+                        </button>
+<button class="w-full text-secondary hover:text-primary py-2 rounded-lg text-sm font-semibold transition-colors">
+                            Cancel Process
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f3f3f3] w-full border-t border-[#e7bdb9]/20">
+<div class="py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left max-w-7xl mx-auto">
+<div class="flex flex-col gap-2">
+<span class="font-bold text-[#5f5e5e] font-headline tracking-tighter text-lg uppercase">RENIEC</span>
+<p class="font-['Inter'] text-xs leading-relaxed text-[#5f5e5e]">© 2024 National Registry of Identification and Civil Status (RENIEC). All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-[#5f5e5e] hover:text-[#d91023] transition-all duration-300 font-['Inter'] text-xs" href="#">Transparency</a>
+<a class="text-[#5f5e5e] hover:text-[#d91023] transition-all duration-300 font-['Inter'] text-xs" href="#">Privacy Policy</a>
+<a class="text-[#5f5e5e] hover:text-[#d91023] transition-all duration-300 font-['Inter'] text-xs" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>

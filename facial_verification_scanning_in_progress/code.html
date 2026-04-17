@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-container": "#e4e2e1",
+              "background": "#f9f9f9",
+              "on-error": "#ffffff",
+              "surface": "#f9f9f9",
+              "outline-variant": "#e7bdb9",
+              "tertiary-fixed": "#cce5ff",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#005a89",
+              "inverse-primary": "#ffb3ad",
+              "primary-fixed": "#ffdad6",
+              "on-tertiary-fixed": "#001d31",
+              "on-primary-container": "#ffecea",
+              "on-tertiary": "#ffffff",
+              "outline": "#926e6b",
+              "tertiary-fixed-dim": "#92ccff",
+              "primary-container": "#d91023",
+              "on-secondary-container": "#656464",
+              "inverse-surface": "#2f3131",
+              "surface-container-low": "#f3f3f3",
+              "on-primary": "#ffffff",
+              "surface-container-high": "#e8e8e8",
+              "primary-fixed-dim": "#ffb3ad",
+              "on-secondary-fixed-variant": "#474747",
+              "secondary-fixed-dim": "#c8c6c6",
+              "error-container": "#ffdad6",
+              "on-surface-variant": "#5d3f3c",
+              "surface-tint": "#c0001a",
+              "surface-bright": "#f9f9f9",
+              "on-secondary": "#ffffff",
+              "on-background": "#1a1c1c",
+              "primary": "#ad0017",
+              "surface-variant": "#e2e2e2",
+              "on-surface": "#1a1c1c",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed": "#1b1c1c",
+              "inverse-on-surface": "#f1f1f1",
+              "on-tertiary-fixed-variant": "#004b73",
+              "secondary": "#5f5e5e",
+              "on-primary-fixed": "#410003",
+              "surface-dim": "#dadada",
+              "surface-container": "#eeeeee",
+              "on-primary-fixed-variant": "#930011",
+              "secondary-fixed": "#e4e2e1",
+              "tertiary-container": "#0073ae",
+              "surface-container-highest": "#e2e2e2",
+              "on-tertiary-container": "#e7f2ff",
+              "error": "#ba1a1a"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanning-line {
+            height: 2px;
+            background: #ad0017;
+            box-shadow: 0 0 15px #d91023;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            animation: scan 3s linear infinite;
+            z-index: 20;
+        }
+        @keyframes scan {
+            0% { top: 0%; }
+            50% { top: 100%; }
+            100% { top: 0%; }
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="bg-[#f9f9f9]/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-[#D91023] dark:text-red-500 font-headline uppercase">
+                National Voter Registry
+            </div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-['Public_Sans'] font-semibold tracking-tight text-sm uppercase text-gray-600 dark:text-gray-400 hover:text-[#D91023] transition-colors duration-200" href="#">Home</a>
+<a class="font-['Public_Sans'] font-semibold tracking-tight text-sm uppercase text-[#ad0017] dark:text-red-400 border-b-2 border-[#ad0017] pb-1 transition-colors duration-200" href="#">Verify</a>
+<a class="font-['Public_Sans'] font-semibold tracking-tight text-sm uppercase text-gray-600 dark:text-gray-400 hover:text-[#D91023] transition-colors duration-200" href="#">Help</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-gray-600 dark:text-gray-400 hover:text-[#D91023] transition-colors duration-200">account_circle</button>
+<button class="bg-[#D91023] text-white px-4 py-2 rounded-lg font-headline font-semibold text-sm active:scale-95 transform transition-transform">Register Now</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8 py-12">
+<!-- Institutional Progress Steppers -->
+<div class="mb-16">
+<div class="flex items-center justify-between max-w-3xl mx-auto relative">
+<!-- Step 1: Identity (Complete) -->
+<div class="flex flex-col items-center z-10">
+<div class="w-10 h-10 rounded-full bg-tertiary flex items-center justify-center text-white mb-2 shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-widest text-tertiary font-label">Identity</span>
+</div>
+<!-- Connector -->
+<div class="absolute top-5 left-[10%] right-[10%] h-[2px] bg-surface-container-highest -z-0">
+<div class="h-full bg-tertiary w-1/2"></div>
+</div>
+<!-- Step 2: Biometrics (Active) -->
+<div class="flex flex-col items-center z-10">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white mb-2 shadow-lg ring-4 ring-primary/10">
+<span class="font-bold">2</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-widest text-primary font-label">Biometrics</span>
+</div>
+<!-- Step 3: Confirmation -->
+<div class="flex flex-col items-center z-10">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary mb-2">
+<span class="font-bold">3</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-widest text-secondary font-label">Confirmation</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Panel: Instructions -->
+<div class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<h1 class="text-3xl font-headline font-extrabold text-on-surface tracking-tight mb-4">Facial Verification</h1>
+<p class="text-secondary font-body leading-relaxed mb-6">We are verifying your identity using your device camera. This process is secure and encrypted.</p>
+<!-- Live Status Message -->
+<div class="bg-primary-fixed p-4 rounded-lg flex items-start gap-3 mb-8">
+<span class="material-symbols-outlined text-primary mt-1">info</span>
+<p class="text-on-primary-fixed-variant text-sm font-semibold">Keep your face steady within the frame</p>
+</div>
+<div class="space-y-4 pt-6">
+<button class="w-full py-4 px-6 bg-surface-container-high text-primary font-headline font-bold rounded-lg hover:bg-surface-container-highest transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">fingerprint</span>
+                            Change to Fingerprint Scan
+                        </button>
+<button class="w-full py-4 px-6 text-secondary font-headline font-bold rounded-lg hover:text-on-surface transition-all flex items-center justify-center gap-2">
+                            Cancel Process
+                        </button>
+</div>
+</div>
+</div>
+<!-- Right Panel: Camera Feed & Scanning -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-low rounded-xl overflow-hidden relative aspect-video shadow-xl">
+<!-- Scanning HUD Overlay -->
+<div class="absolute inset-0 z-10 flex items-center justify-center">
+<!-- Camera Frame Corners -->
+<div class="absolute top-12 left-12 w-16 h-16 border-t-4 border-l-4 border-primary rounded-tl-lg"></div>
+<div class="absolute top-12 right-12 w-16 h-16 border-t-4 border-r-4 border-primary rounded-tr-lg"></div>
+<div class="absolute bottom-12 left-12 w-16 h-16 border-b-4 border-l-4 border-primary rounded-bl-lg"></div>
+<div class="absolute bottom-12 right-12 w-16 h-16 border-b-4 border-r-4 border-primary rounded-br-lg"></div>
+<!-- Face Target -->
+<div class="w-72 h-72 border-2 border-dashed border-white/40 rounded-full flex items-center justify-center">
+<div class="scanning-line"></div>
+</div>
+</div>
+<!-- Simulated Camera Feed -->
+<img alt="Camera feed" class="w-full h-full object-cover grayscale-[20%] opacity-90 blur-[1px]" data-alt="front view portrait of a person looking directly into camera in neutral lighting with clean background for identity verification" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnflg40UzAJVWGJmQ2P2piRYcoiu13_pYTOHP6bZyWGi497V-gUem552Wsvjv7BcYm43IX_kZlBe7QZEx1PosPCD0uQF_NOJiF49EplVJailPfM5qxElVH81b7uywjbv_lVFgWE8vvnqJOejMFCKB0rkxHgLNLp82ycc7btEj1bSOBarHo0Y-4Sz_51ZRJw4jqLdxViO3CfYfnrdKOatjs-3y1jNYwFAnnx2J8Q79dzPaDRg-VNCaE73u-HsDGvKujKZ3pFr-IAylf"/>
+<!-- Progress Bar Overlay -->
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/60 to-transparent z-20">
+<div class="flex justify-between items-end mb-2">
+<span class="text-white font-headline font-black tracking-widest text-sm uppercase">SCANNING...</span>
+<span class="text-white font-headline font-black text-sm">45%</span>
+</div>
+<div class="h-2 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[45%] shadow-[0_0_10px_#d91023]"></div>
+</div>
+</div>
+</div>
+<!-- Action Button Below Feed -->
+<div class="mt-8 flex justify-end">
+<button class="bg-surface-container-highest text-secondary-fixed-dim px-12 py-5 rounded-xl font-headline font-black text-lg uppercase tracking-widest flex items-center gap-3 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined animate-spin" style="font-variation-settings: 'wght' 700;">sync</span>
+                        Processing...
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f3f3f3] dark:bg-slate-900 w-full py-16 px-8 mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto w-full space-y-4 md:space-y-0">
+<div class="text-lg font-bold text-gray-900 dark:text-white">
+                National Voter Registry Commission
+            </div>
+<div class="flex space-x-6">
+<a class="font-['Inter'] text-xs font-medium uppercase tracking-widest text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-all" href="#">Privacy</a>
+<a class="font-['Inter'] text-xs font-medium uppercase tracking-widest text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-all" href="#">Transparency</a>
+<a class="font-['Inter'] text-xs font-medium uppercase tracking-widest text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-all" href="#">Contact</a>
+</div>
+<div class="font-['Inter'] text-xs font-medium uppercase tracking-widest text-gray-500 dark:text-gray-400">
+                © 2024 National Voter Registry Commission. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>
